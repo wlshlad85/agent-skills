@@ -72,6 +72,14 @@ unspecified librarian. Docs only (`*.md`, `*.txt`); source trees were not copied
 
 **Total: 65,446 words** in `research-corpus/repos/`.
 
+**Extraction rule:** `*.md` and `*.txt` only, excluding `.git/` and `node_modules/` — and
+excluding **dependency and build manifests**. A first pass swept in `holomem-v0/requirements.txt`
+(`pandas`, `matplotlib`), which Socket Security correctly flagged as this repo declaring two new
+direct Python dependencies. `agent-skills` is a documentation project with no Python code, so
+that was a false signal introduced by the extraction, not a real dependency. Removed.
+Any future pass must exclude `requirements*.txt`, `package*.json`, `Pipfile*`, `constraints*.txt`
+and lockfiles — they are build inputs, not documentation.
+
 Findings mapped against the ledger's nine silences: **`research-corpus/REPO-FINDINGS.md`** —
 read this before Stage 1. Three silences answered, two partially, one (L-53, triggering)
 untouched.
