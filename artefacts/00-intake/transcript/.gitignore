@@ -1,0 +1,6 @@
+# Raw third-party transcript = pipeline INPUT, never a committed deliverable.
+# agent-skills is a PUBLIC repo; committing the full verbatim talk would
+# republish Garry Tan's copyrighted content rather than cite it.
+# The ledger (01-ledger/) carries short quotes + source URLs instead.
+raw-*.html
+*.txt
