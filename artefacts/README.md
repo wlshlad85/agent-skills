@@ -25,7 +25,7 @@ So the pipeline's first job is to keep those separable, permanently.
 
 | # | Layer | Folder | What it holds | Gate to the next layer |
 |---|---|---|---|---|
-| 0 | **Transcript Ledger** | `01-ledger/` | Every claim as a typed row with a short verbatim quote and an ID | Both mirrors reconciled; single-source rows flagged |
+| 0 | **Transcript Ledger** | `01-ledger/` | Every claim as a typed row with a short verbatim quote and an ID | **DONE** — 47 rows, both mirrors reconciled, 0 single-source |
 | 1 | **Constitution** | `02-constitution/` | 20–30 invariants, each tagged `gary` / `derived` / `ours`, each citing ledger IDs | No untagged article survives review |
 | 2 | **Behaviour Inference** | `03-behaviour-inference/` | Day-N behaviour → capability → mechanism, with confidence and a falsifier | Every `PHENOMENOLOGY` row consumed |
 | 3 | **Recipe PRD** | `04-recipe-prd/` | Component inventory; each cites behaviours served and articles obeyed | Every mechanism has exactly one owning component |
