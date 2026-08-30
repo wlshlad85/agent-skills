@@ -1,0 +1,285 @@
+# Project: langchain
+## Graph Summary
+11194 nodes, 100341 edges (30 selected)
+Types: 27 doc, 113 section, 2468 file, 4936 function, 1243 class, 75 dep, 2332 entity
+
+## Categories
+- **function** (14/4936): _build_final_ai_message_content, _build_limit_exceeded_message, _build_tool_message_content, create_agent, create_conversational_retrieval_agent, create_json_chat_agent, create_vectorstore_router_agent, _construct_responses_api_input, _construct_lc_result_from_responses_api, create_vectorstore_agent, _build_commands, create_xml_agent, _construct_responses_api_payload, _convert_agent_action_to_messages
+- **file** (11/2468): libs/langchain_v1/langchain/agents/factory.py, libs/langchain/langchain_classic/agents/agent_toolkits/vectorstore/base.py, libs/langchain_v1/langchain/agents/middleware/summarization.py, libs/partners/ollama/langchain_ollama/chat_models.py, libs/langchain_v1/langchain/agents/middleware/tool_call_limit.py, libs/langchain_v1/langchain/agents/middleware/model_call_limit.py, libs/langchain/langchain_classic/agents/xml/base.py, libs/partners/openai/langchain_openai/chat_models/base.py, libs/langchain/langchain_classic/agents/agent_toolkits/conversational_retrieval/openai_functions.py, libs/langchain/langchain_classic/agents/json_chat/base.py, libs/langchain/langchain_classic/agents/agent.py
+- **class** (2/1243): Agent, XMLAgent
+- **entity** (3/2332): agent, build, agents
+
+## Relationships
+- libs/langchain_v1/langchain/agents/factory.py --[exports]--> _build_commands
+- _build_commands --[defined_in]--> libs/langchain_v1/langchain/agents/factory.py
+- libs/langchain_v1/langchain/agents/factory.py --[exports]--> create_agent
+- create_agent --[defined_in]--> libs/langchain_v1/langchain/agents/factory.py
+- create_agent --[call]--> _build_commands
+- libs/langchain_v1/langchain/agents/middleware/model_call_limit.py --[exports]--> _build_limit_exceeded_message
+- _build_limit_exceeded_message --[defined_in]--> libs/langchain_v1/langchain/agents/middleware/model_call_limit.py
+- libs/langchain_v1/langchain/agents/middleware/tool_call_limit.py --[exports]--> _build_tool_message_content
+- _build_tool_message_content --[defined_in]--> libs/langchain_v1/langchain/agents/middleware/tool_call_limit.py
+- libs/langchain_v1/langchain/agents/middleware/tool_call_limit.py --[exports]--> _build_final_ai_message_content
+- _build_final_ai_message_content --[defined_in]--> libs/langchain_v1/langchain/agents/middleware/tool_call_limit.py
+- libs/langchain/langchain_classic/agents/agent_toolkits/conversational_retrieval/openai_functions.py --[exports]--> create_conversational_retrieval_agent
+- create_conversational_retrieval_agent --[defined_in]--> libs/langchain/langchain_classic/agents/agent_toolkits/conversational_retrieval/openai_functions.py
+- libs/langchain/langchain_classic/agents/agent_toolkits/vectorstore/base.py --[exports]--> create_vectorstore_agent
+- create_vectorstore_agent --[defined_in]--> libs/langchain/langchain_classic/agents/agent_toolkits/vectorstore/base.py
+- libs/langchain/langchain_classic/agents/agent_toolkits/vectorstore/base.py --[exports]--> create_vectorstore_router_agent
+- create_vectorstore_router_agent --[defined_in]--> libs/langchain/langchain_classic/agents/agent_toolkits/vectorstore/base.py
+- libs/langchain/langchain_classic/agents/agent.py --[exports]--> Agent
+- Agent --[defined_in]--> libs/langchain/langchain_classic/agents/agent.py
+- libs/langchain/langchain_classic/agents/json_chat/base.py --[exports]--> create_json_chat_agent
+- create_json_chat_agent --[defined_in]--> libs/langchain/langchain_classic/agents/json_chat/base.py
+- libs/langchain/langchain_classic/agents/xml/base.py --[exports]--> XMLAgent
+- XMLAgent --[defined_in]--> libs/langchain/langchain_classic/agents/xml/base.py
+- libs/langchain/langchain_classic/agents/xml/base.py --[exports]--> create_xml_agent
+- create_xml_agent --[defined_in]--> libs/langchain/langchain_classic/agents/xml/base.py
+- libs/partners/openai/langchain_openai/chat_models/base.py --[exports]--> _construct_responses_api_payload
+- _construct_responses_api_payload --[defined_in]--> libs/partners/openai/langchain_openai/chat_models/base.py
+- libs/partners/openai/langchain_openai/chat_models/base.py --[exports]--> _construct_responses_api_input
+- _construct_responses_api_input --[defined_in]--> libs/partners/openai/langchain_openai/chat_models/base.py
+- libs/partners/openai/langchain_openai/chat_models/base.py --[exports]--> _construct_lc_result_from_responses_api
+- _construct_lc_result_from_responses_api --[defined_in]--> libs/partners/openai/langchain_openai/chat_models/base.py
+- _construct_responses_api_payload --[call]--> _construct_responses_api_input
+- _convert_agent_action_to_messages --[mentions]--> agents
+- libs/langchain_v1/langchain/agents/factory.py --[mentions]--> agents
+- _build_commands --[mentions]--> agents
+- create_agent --[mentions]--> agents
+- libs/langchain_v1/langchain/agents/middleware/model_call_limit.py --[mentions]--> agents
+- _build_limit_exceeded_message --[mentions]--> agents
+- libs/langchain_v1/langchain/agents/middleware/summarization.py --[mentions]--> agents
+- libs/langchain_v1/langchain/agents/middleware/tool_call_limit.py --[mentions]--> agents
+- _build_tool_message_content --[mentions]--> agents
+- _build_final_ai_message_content --[mentions]--> agents
+- libs/langchain/langchain_classic/agents/agent_toolkits/conversational_retrieval/openai_functions.py --[mentions]--> agents
+- create_conversational_retrieval_agent --[mentions]--> agents
+- libs/langchain/langchain_classic/agents/agent_toolkits/vectorstore/base.py --[mentions]--> agents
+- create_vectorstore_agent --[mentions]--> agents
+- create_vectorstore_router_agent --[mentions]--> agents
+- libs/langchain/langchain_classic/agents/agent.py --[mentions]--> agents
+- Agent --[mentions]--> agents
+- libs/langchain/langchain_classic/agents/json_chat/base.py --[mentions]--> agents
+- create_json_chat_agent --[mentions]--> agents
+- libs/langchain/langchain_classic/agents/xml/base.py --[mentions]--> agents
+- XMLAgent --[mentions]--> agents
+- create_xml_agent --[mentions]--> agents
+- libs/langchain_v1/langchain/agents/factory.py --[mentions]--> build
+- _build_commands --[mentions]--> build
+- libs/langchain_v1/langchain/agents/middleware/model_call_limit.py --[mentions]--> build
+- _build_limit_exceeded_message --[mentions]--> build
+- libs/langchain_v1/langchain/agents/middleware/tool_call_limit.py --[mentions]--> build
+- _build_tool_message_content --[mentions]--> build
+- _build_final_ai_message_content --[mentions]--> build
+- _convert_agent_action_to_messages --[mentions]--> agent
+- libs/langchain_v1/langchain/agents/factory.py --[mentions]--> agent
+- create_agent --[mentions]--> agent
+- libs/langchain/langchain_classic/agents/agent_toolkits/conversational_retrieval/openai_functions.py --[mentions]--> agent
+- create_conversational_retrieval_agent --[mentions]--> agent
+- libs/langchain/langchain_classic/agents/agent_toolkits/vectorstore/base.py --[mentions]--> agent
+- create_vectorstore_agent --[mentions]--> agent
+- create_vectorstore_router_agent --[mentions]--> agent
+- libs/langchain/langchain_classic/agents/agent.py --[mentions]--> agent
+- Agent --[mentions]--> agent
+- libs/langchain/langchain_classic/agents/json_chat/base.py --[mentions]--> agent
+- create_json_chat_agent --[mentions]--> agent
+- libs/langchain/langchain_classic/agents/xml/base.py --[mentions]--> agent
+- XMLAgent --[mentions]--> agent
+- create_xml_agent --[mentions]--> agent
+
+## Node Details
+### _build_final_ai_message_content (function) [1, keyword: "are", "build"]
+- signature: (thread_count: int, run_count: int, thread_limit: int | None, run_limit: int | None, tool_name: str | None,) -> str
+- params: thread_count, run_count, thread_limit, run_limit, tool_name
+- docstring: Exception raised when tool call limits are exceeded. This exception is raised when the configured exit behavior is `'error'` and either the thread or run tool call limit has been exceeded.
+- edges: exports→libs/langchain_v1/langchain/agents/middleware/tool_call_limit.py, defined_in→libs/langchain_v1/langchain/agents/middleware/tool_call_limit.py, mentions→agents, mentions→build
+
+### _build_limit_exceeded_message (function) [1, keyword: "are", "build"]
+- signature: (thread_count: int, run_count: int, thread_limit: int | None, run_limit: int | None,) -> str
+- params: thread_count, run_count, thread_limit, run_limit
+- docstring: Exception raised when model call limits are exceeded. This exception is raised when the configured exit behavior is `'error'` and either the thread or run model call limit has been exceeded.
+- edges: exports→libs/langchain_v1/langchain/agents/middleware/model_call_limit.py, defined_in→libs/langchain_v1/langchain/agents/middleware/model_call_limit.py, mentions→agents, mentions→build
+
+### _build_tool_message_content (function) [1, keyword: "are", "build"]
+- signature: (tool_name: str | None) -> str
+- params: tool_name
+- docstring: Exception raised when tool call limits are exceeded. This exception is raised when the configured exit behavior is `'error'` and either the thread or run tool call limit has been exceeded.
+- edges: exports→libs/langchain_v1/langchain/agents/middleware/tool_call_limit.py, defined_in→libs/langchain_v1/langchain/agents/middleware/tool_call_limit.py, mentions→agents, mentions→build
+
+### libs/langchain_v1/langchain/agents/factory.py (file) [0.97, keyword: "are", "agent", "build"]
+- source: libs/langchain_v1/langchain/agents/factory.py
+- lang: py
+- exports: _ComposedExtendedModelResponse, _scrub_inputs, _normalize_to_model_response, _build_commands, _chain_model_call_handlers, _chain_async_model_call_handlers, _resolve_schema, _extract_metadata, _get_can_jump_to, _supports_provider_strategy, _handle_structured_output_error, _chain_tool_call_wrappers, _chain_async_tool_call_wrappers, create_agent, _resolve_jump, _fetch_last_ai_and_tool_messages, _make_model_to_tools_edge, _make_model_to_model_edge, _make_tools_to_model_edge, _add_middleware_edge
+- imports: 
+- contentTerms: !!! tip "", """, """Compose async wrappers into middleware stack (first = outermost)., """Compose two async wrappers where outer wraps inner.""", """Compose two wrappers where outer wraps inner.""", "openai:gpt-4", # Chain all wrappers: first -> second -> ... -> last, # Create a callable that invokes inner with the original execute, # Create an async callable that invokes inner with the original execute, # Outer can call call_inner multiple times, 'after_model', 'before_model', 'input', 'output', (bound_model, effective_response_format), (should_retry, retry_tool_message), ) -> (, ) -> Callable[, ) -> CompiledStateGraph[, ) -> ToolMessage | Command[Any]:, ):, *,, A compiled `StateGraph` that can be used for chat interactions., AIMessage, AgentState, AgentState[ResponseT], ContextT, _InputAgentState, _OutputAgentState[ResponseT], Annotated, Args:, AssertionError: If duplicate middleware instances are provided., Awaitable[ToolMessage | Command[Any]],, BaseCache, BaseChatModel, CLIENT, Callable, Callable[, Can be a `ToolStrategy`, `ProviderStrategy`, or a Pydantic model class., Can be a `str` (which will be converted to a `SystemMessage`) or a, Can be a string identifier (e.g., `"openai:gpt-4"`) or a direct chat model, ChatOpenAI, Command
+- edges: exports→_build_commands, defined_in→_build_commands, exports→create_agent, defined_in→create_agent, mentions→agents, mentions→build, mentions→agent
+
+### libs/langchain/langchain_classic/agents/agent_toolkits/vectorstore/base.py (file) [0.97, keyword: "how", "agent", "build"]
+- source: libs/langchain/langchain_classic/agents/agent_toolkits/vectorstore/base.py
+- lang: py
+- exports: create_vectorstore_agent, create_vectorstore_router_agent
+- imports: 
+- contentTerms: !!! note, """, """Construct a VectorStore router agent from an LLM and tools., "Read more here on how to create agents that query vector stores: ", "See API reference for this function for a replacement implementation: ", "This function will continue to be supported, but it is recommended for new ", "full-featured framework for building agents, including support for ", "https://python.langchain.com/docs/how_to/qa_chat_history_how_to/#agents", "tool-calling, persistence of state, and human-in-the-loop workflows. ", "use cases to be built with LangGraph. LangGraph offers a more flexible and ", ) -> AgentExecutor:, ),, **(agent_executor_kwargs or {}),, **kwargs: Any,, @deprecated(, API, AgentExecutor, Args:, E501, Either you can call it or use run method with the query to get the response., FBT001, FBT002, LLM, PREFIX, ROUTER_PREFIX, Returns a callable AgentExecutor object., Returns:, This class is deprecated. See below for a replacement that uses tool calling, ZeroShotAgent, agent = ZeroShotAgent(llm_chain=llm_chain, allowed_tools=tool_names, **kwargs), agent., agent=agent,, agent_executor_kwargs: If there is any other parameter you want to send to the, agent_executor_kwargs: dict[str, Any] | None = None,, callback_manager: BaseCallbackManager | None = None,, callback_manager: Object to handle the callback, callback_manager=callback_manager,, def create_vectorstore_router_agent(, is, kwargs: Additional named parameters to pass to the `ZeroShotAgent`.
+- edges: exports→create_vectorstore_agent, defined_in→create_vectorstore_agent, exports→create_vectorstore_router_agent, defined_in→create_vectorstore_router_agent, mentions→agents, mentions→agent
+
+### libs/langchain_v1/langchain/agents/middleware/summarization.py (file) [0.97, keyword: "are", "agent", "build"]
+- source: libs/langchain_v1/langchain/agents/middleware/summarization.py
+- lang: py
+- exports: _get_approximate_token_counter, SummarizationMiddleware
+- imports: 
+- contentTerms: !!! example, """, """Absolute number of messages., """Absolute number of tokens., """Initialize summarization middleware., """Summarizes conversation history when token limits are approached., """Tune parameters of approximate token counter based on model type.""", """Union type for context size specifications., # API: https://platform.claude.com/docs/en/build-with-claude/token-counting, ) -> None:, **deprecated_kwargs: Any,, *,, 20, AIMessage, API, ARTIFACTS, Args:, Can be either:, ContextFraction, ContextMessages, ContextMessages = tuple[Literal["messages"], int], ContextSize, ContextSize = ContextFraction | ContextTokens | ContextMessages, ContextTokens, ContextTokens = tuple[Literal["tokens"], int], DEFAULT_SUMMARY_PROMPT, Defaults to keeping the most recent `20` messages., Does not support multiple values like `trigger`., E501, Example:, INTENT, NEXT, None, ONLY, Provide a single, REMOVE_ALL_MESSAGES, SESSION, SIM103, SLF001, STEPS
+- edges: mentions→agents
+
+### libs/partners/ollama/langchain_ollama/chat_models.py (file) [0.91, keyword: "how", "mak", "generat", "construct"]
+- source: libs/partners/ollama/langchain_ollama/chat_models.py
+- lang: py
+- exports: _get_usage_metadata_from_generation_info, _parse_json_string, _parse_arguments_from_tool_call, _get_tool_calls_from_response, _lc_tool_call_to_openai_tool_call, _get_image_from_data_content_block, _is_pydantic_class, ChatOllama
+- imports: 
+- contentTerms: !!! note, !!! version-added "Added in `langchain-ollama` 0.3.4", !!! warning, !!! warning "Behavior changed in `langchain-ollama` 0.2.2", !!! warning "Behavior changed in `langchain-ollama` 0.3.0", """, """  # noqa: E501, """  # noqa: E501, pylint: disable=line-too-long, """Additional kwargs to pass to the httpx clients. Pass headers in here., """Assemble the parameters for a chat completion request., """Base url the model is hosted under., """Bind tool-like objects to this chat model., """Controls the balance between coherence and diversity of the output., """Convert a BaseMessage list to list of messages for Ollama to consume., """Enable Mirostat sampling for controlling perplexity., """Get standard params for tracing.""", """How long the model will stay loaded into memory.""", """Maximum number of tokens to predict when generating text., """Model name to use.""", """Reduces the probability of generating nonsense., """Return type of chat model.""", """Set clients to use for ollama.""", """Sets how far back for the model to look back to prevent repetition., """Sets how strongly to penalize repetitions., """Sets the number of threads to use during computation., """Sets the random number seed to use for generation., """Sets the size of the context window used to generate the next token., """Sets the stop tokens to use.""", """Specify the format of the output (options: `'json'`, JSON schema).""", """Tail free sampling., """The async client to use for making requests.""", """The client to use for making requests.""", """The number of GPUs to use., """The temperature of the model., """Whether to validate the model exists in Ollama locally on initialization., """Works together with top-k., "AIMessageChunk", final_chunk.message, "Make sure the model was properly constructed.", "Must either have type 'text' or type 'image_url' ", "Ollama async client is not initialized. "
+
+### libs/langchain_v1/langchain/agents/middleware/tool_call_limit.py (file) [0.74, keyword: "agent", "build"]
+- source: libs/langchain_v1/langchain/agents/middleware/tool_call_limit.py
+- lang: py
+- exports: ToolCallLimitState, _build_tool_message_content, _build_final_ai_message_content, ToolCallLimitExceededError, ToolCallLimitMiddleware
+- imports: 
+- contentTerms: !!! example "Raise exception on limit", !!! example "Stop immediately when limit exceeded", '__all__', 'continue', 'end', 'error', AIMessage, AgentState, Any, None, NotImplementedError, TYPE_CHECKING, ToolCallLimitExceededError, ToolCallLimitMiddleware, ToolCallLimitState, ToolMessage, exit_behavior, run_limit, thread_limit
+- edges: exports→_build_tool_message_content, defined_in→_build_tool_message_content, exports→_build_final_ai_message_content, defined_in→_build_final_ai_message_content, mentions→agents, mentions→build
+
+### libs/langchain_v1/langchain/agents/middleware/model_call_limit.py (file) [0.74, keyword: "agent", "build"]
+- source: libs/langchain_v1/langchain/agents/middleware/model_call_limit.py
+- lang: py
+- exports: ModelCallLimitState, _build_limit_exceeded_message, ModelCallLimitExceededError, ModelCallLimitMiddleware
+- imports: 
+- contentTerms: 'end', 'error', AgentState, Any, Command, ModelCallLimitExceededError, ModelCallLimitMiddleware, ModelCallLimitState, None, TYPE_CHECKING, exit_behavior
+- edges: exports→_build_limit_exceeded_message, defined_in→_build_limit_exceeded_message, mentions→agents, mentions→build
+
+### libs/langchain/langchain_classic/agents/xml/base.py (file) [0.74, keyword: "are", "agent"]
+- source: libs/langchain/langchain_classic/agents/xml/base.py
+- lang: py
+- exports: XMLAgent, create_xml_agent
+- imports: 
+- contentTerms: """, """Chain to use to predict action.""", """List of tools this agent has access to.""", """Return an XMLAgentOutputParser.""", """Return the default prompt for the XML agent.""", "intermediate_steps": log,, "question": kwargs["input"],, "stop": ["</tool_input>", "</final_answer>"],, "tools": tools,, "{intermediate_steps}",, ) -> AgentAction | AgentFinish:, ) -> Runnable:, * `agent_scratchpad`: contains previous agent actions and tool outputs as, * `tools`: contains descriptions for each tool., **kwargs: Any,, *,, @override, @property, @staticmethod, A Runnable sequence representing an agent. It takes as input all the same input, AgentAction or AgentFinish., Args:, E501, Example:, False, Here's an example:, If `False`, does not add a stop token., If `True`, adds a stop token of "</tool_input>" to avoid hallucinates., If a list of str, uses the provided list as the stop tokens., LLM, LLMChain, Prompt:, Returns:, The prompt must have input keys:, True, XML, XMLAgent, You may to set this to False if the LLM you are using, `agent_scratchpad`: contains previous agent actions and tool outputs., `tools`: contains descriptions for each tool.
+- edges: exports→XMLAgent, defined_in→XMLAgent, exports→create_xml_agent, defined_in→create_xml_agent, mentions→agents, mentions→agent
+
+### create_agent (function) [0.71, keyword: "agent"]
+- signature: (model: str | BaseChatModel, tools: Sequence[BaseTool | Callable[..., Any] | dict[str, Any]] | None = None, *, system_prompt: str | SystemMessage | None = None, middleware: Sequence[AgentMiddleware[StateT_co, ContextT]] = (), response_format: ResponseFormat[ResponseT] | type[ResponseT] | dict[str, Any] | None = None, state_schema: type[AgentState[ResponseT]] | None = None, context_schema: type[ContextT] | None = None, checkpointer: Checkpointer | None = None, store: BaseStore | None = None, interrupt_before: list[str] | None = None, interrupt_after: list[str] | None = None, debug: bool = False, name: str | None = None, cache: BaseCache[Any] | None = None,) -> CompiledStateGraph[
+    AgentState[ResponseT], ContextT
+- params: model, tools, Any] | dict[str, Any]] | None, *, system_prompt, middleware, ContextT]], response_format, Any] | None, state_schema, context_schema, checkpointer, store, interrupt_before, interrupt_after, debug, name, cache
+- edges: exports→libs/langchain_v1/langchain/agents/factory.py, defined_in→libs/langchain_v1/langchain/agents/factory.py, call→_build_commands, mentions→agents, mentions→agent
+
+### create_conversational_retrieval_agent (function) [0.71, keyword: "agent"]
+- signature: (llm: BaseLanguageModel, tools: list[BaseTool], remember_intermediate_steps: bool = True, # noqa: FBT001,FBT002 memory_key: str = "chat_history", system_message: SystemMessage | None = None, verbose: bool = False, # noqa: FBT001,FBT002 max_token_limit: int = 2000, **kwargs: Any,) -> AgentExecutor
+- params: llm, tools, remember_intermediate_steps, # noqa, FBT002
+    memory_key, system_message, verbose, # noqa, FBT002
+    max_token_limit, **kwargs
+- edges: exports→libs/langchain/langchain_classic/agents/agent_toolkits/conversational_retrieval/openai_functions.py, defined_in→libs/langchain/langchain_classic/agents/agent_toolkits/conversational_retrieval/openai_functions.py, mentions→agents, mentions→agent
+
+### create_json_chat_agent (function) [0.71, keyword: "agent"]
+- signature: (llm: BaseLanguageModel, tools: Sequence[BaseTool], prompt: ChatPromptTemplate, stop_sequence: bool | list[str] = True, # noqa: FBT001,FBT002 tools_renderer: ToolsRenderer = render_text_description, template_tool_response: str = TEMPLATE_TOOL_RESPONSE,) -> Runnable
+- params: llm, tools, prompt, stop_sequence, # noqa, FBT002
+    tools_renderer, template_tool_response
+- edges: exports→libs/langchain/langchain_classic/agents/json_chat/base.py, defined_in→libs/langchain/langchain_classic/agents/json_chat/base.py, mentions→agents, mentions→agent
+
+### create_vectorstore_router_agent (function) [0.71, keyword: "agent"]
+- signature: (llm: BaseLanguageModel, toolkit: VectorStoreRouterToolkit, callback_manager: BaseCallbackManager | None = None, prefix: str = ROUTER_PREFIX, verbose: bool = False, # noqa: FBT001,FBT002 agent_executor_kwargs: dict[str, Any] | None = None, **kwargs: Any,) -> AgentExecutor
+- params: llm, toolkit, callback_manager, prefix, verbose, # noqa, FBT002
+    agent_executor_kwargs, Any] | None, **kwargs
+- edges: exports→libs/langchain/langchain_classic/agents/agent_toolkits/vectorstore/base.py, defined_in→libs/langchain/langchain_classic/agents/agent_toolkits/vectorstore/base.py, mentions→agents, mentions→agent
+
+### Agent (class) [0.71, keyword: "agent"]
+- docstring: Agent that calls the language model and deciding the action. This is driven by a LLMChain. The prompt in the LLMChain MUST include a variable called "agent_scratchpad" where the agent can put its inte
+- edges: exports→libs/langchain/langchain_classic/agents/agent.py, defined_in→libs/langchain/langchain_classic/agents/agent.py, mentions→agents, mentions→agent
+
+### _construct_responses_api_input (function) [0.71, keyword: "construct"]
+- signature: (messages: Sequence[BaseMessage]) -> list
+- params: messages
+- edges: exports→libs/partners/openai/langchain_openai/chat_models/base.py, defined_in→libs/partners/openai/langchain_openai/chat_models/base.py, call→_construct_responses_api_payload
+
+### _construct_lc_result_from_responses_api (function) [0.71, keyword: "construct"]
+- signature: (response: Response, schema: type[_BM] | None = None, metadata: dict | None = None, output_version: str | None = None,) -> ChatResult
+- params: response, schema, metadata, output_version
+- edges: exports→libs/partners/openai/langchain_openai/chat_models/base.py, defined_in→libs/partners/openai/langchain_openai/chat_models/base.py
+
+### create_vectorstore_agent (function) [0.71, keyword: "agent"]
+- signature: (llm: BaseLanguageModel, toolkit: VectorStoreToolkit, callback_manager: BaseCallbackManager | None = None, prefix: str = PREFIX, verbose: bool = False, # noqa: FBT001,FBT002 agent_executor_kwargs: dict[str, Any] | None = None, **kwargs: Any,) -> AgentExecutor
+- params: llm, toolkit, callback_manager, prefix, verbose, # noqa, FBT002
+    agent_executor_kwargs, Any] | None, **kwargs
+- edges: exports→libs/langchain/langchain_classic/agents/agent_toolkits/vectorstore/base.py, defined_in→libs/langchain/langchain_classic/agents/agent_toolkits/vectorstore/base.py, mentions→agents, mentions→agent
+
+### libs/partners/openai/langchain_openai/chat_models/base.py (file) [1, structural]
+- source: libs/partners/openai/langchain_openai/chat_models/base.py
+- lang: py
+- exports: _get_default_model_profile, _convert_dict_to_message, _sanitize_chat_completions_content, _format_message_content, _convert_message_to_dict, _convert_delta_to_message_chunk, _update_token_usage, OpenAIContextOverflowError, OpenAIAPIContextOverflowError, _handle_openai_bad_request, _handle_openai_api_error, _model_prefers_responses_api, BaseChatOpenAI, ChatOpenAI, _is_pydantic_class, _lc_tool_call_to_openai_tool_call, _lc_invalid_tool_call_to_openai_tool_call, _url_to_size, _count_image_tokens, _is_url, _is_b64, _resize, _convert_to_openai_response_format, _oai_structured_outputs_parser, OpenAIRefusalError, _create_usage_metadata, _create_usage_metadata_responses, _is_builtin_tool, _use_responses_api, _get_last_messages, _construct_responses_api_payload, _format_annotation_to_lc, _format_annotation_from_lc, _convert_chat_completions_blocks_to_responses, _ensure_valid_tool_message_content, _make_computer_call_output_from_message, _make_custom_tool_output_from_message, _pop_index_and_sub_index, _construct_responses_api_input, _get_output_text, _construct_lc_result_from_responses_api, _convert_responses_chunk_to_generation_chunk
+- imports: 
+- contentTerms: !!! example "LM Studio example with TTL (auto-eviction)", !!! example "vLLM example with custom parameters", !!! note, !!! note "OpenAI-compatible endpoints", !!! note "Parallel tool calls", !!! note "Troubleshooting with non-OpenAI backends", !!! tip "Preserved params", !!! version-added "Added in, !!! version-added "Added in `langchain-openai` 0.3.24", !!! version-added "Added in `langchain-openai` 0.3.26", !!! version-added "Added in `langchain-openai` 0.3.28", !!! version-added "Added in `langchain-openai` 0.3.9", !!! warning, !!! warning "API scope", !!! warning "Behavior changed in `langchain-openai` 0.3.0", !!! warning "Behavior changed in `langchain-openai` 0.3.12", !!! warning "Behavior changed in `langchain-openai` 0.3.21", !!! warning "Behavior changed in `langchain-openai` 0.3.35", !!! warning "Behavior changed in `langchain-openai` 1.0.0", " for information on how messages are converted to tokens.", """, """  # noqa: E501, """Additional fields to include in generations from Responses API., """Advance indexes tracked during streaming., """Automatically inferred from env var `OPENAI_ORG_ID` if not provided.""", """Bind tool-like objects to this chat model., """Build extra kwargs from additional params that were passed in.""", """Check that sync client is available, raise error if not.""", """Configuration for, """Constrains effort on reasoning for reasoning models., """Construct `ChatResponse` from OpenAI Response API response.""", """Construct the input for the OpenAI Responses API.""", """Controls the verbosity level of responses for reasoning models., """Convert chat completions content blocks to Responses API format., """Default stop sequences.""", """Determine whether to include usage metadata in streaming output., """Error raised when OpenAI Structured Outputs API returns a refusal., """Get chunk from completion (e.g., from final completion of a stream).""", """Get standard params for tracing.""", """Get the attributes of the langchain object."""
+- edges: exports→_construct_responses_api_payload, defined_in→_construct_responses_api_payload, exports→_construct_responses_api_input, defined_in→_construct_responses_api_input, exports→_construct_lc_result_from_responses_api, defined_in→_construct_lc_result_from_responses_api
+
+### _build_commands (function) [0.86, structural]
+- signature: (model_response: ModelResponse, middleware_commands: list[Command[Any]] | None = None,) -> list[Command[Any]]
+- params: model_response, middleware_commands
+- edges: exports→libs/langchain_v1/langchain/agents/factory.py, defined_in→libs/langchain_v1/langchain/agents/factory.py, call→create_agent, mentions→agents, mentions→build
+
+### create_xml_agent (function) [0.86, structural]
+- signature: (llm: BaseLanguageModel, tools: Sequence[BaseTool], prompt: BasePromptTemplate, tools_renderer: ToolsRenderer = render_text_description, *, stop_sequence: bool | list[str] = True,) -> Runnable
+- params: llm, tools, prompt, tools_renderer, *, stop_sequence
+- edges: exports→libs/langchain/langchain_classic/agents/xml/base.py, defined_in→libs/langchain/langchain_classic/agents/xml/base.py, mentions→agents, mentions→agent
+
+### XMLAgent (class) [0.79, structural]
+- docstring: Agent that uses XML tags. Args: tools: list of tools the agent can choose from llm_chain: The LLMChain to call to predict the next action Examples: ```python from langchain_classic.agents import XMLAg
+- edges: exports→libs/langchain/langchain_classic/agents/xml/base.py, defined_in→libs/langchain/langchain_classic/agents/xml/base.py, mentions→agents, mentions→agent
+
+### agent (entity) [1, bridge]
+- mentions: 370
+- edges: mentions→_convert_agent_action_to_messages, mentions→libs/langchain_v1/langchain/agents/factory.py, mentions→create_agent, mentions→libs/langchain/langchain_classic/agents/agent_toolkits/conversational_retrieval/openai_functions.py, mentions→create_conversational_retrieval_agent, mentions→libs/langchain/langchain_classic/agents/agent_toolkits/vectorstore/base.py, mentions→create_vectorstore_agent, mentions→create_vectorstore_router_agent, mentions→libs/langchain/langchain_classic/agents/agent.py, mentions→Agent, mentions→libs/langchain/langchain_classic/agents/json_chat/base.py, mentions→create_json_chat_agent, mentions→libs/langchain/langchain_classic/agents/xml/base.py, mentions→XMLAgent, mentions→create_xml_agent
+
+### build (entity) [0.96, bridge]
+- mentions: 18
+- edges: mentions→libs/langchain_v1/langchain/agents/factory.py, mentions→_build_commands, mentions→libs/langchain_v1/langchain/agents/middleware/model_call_limit.py, mentions→_build_limit_exceeded_message, mentions→libs/langchain_v1/langchain/agents/middleware/tool_call_limit.py, mentions→_build_tool_message_content, mentions→_build_final_ai_message_content
+
+### agents (entity) [0.92, bridge]
+- mentions: 1206
+- edges: mentions→_convert_agent_action_to_messages, mentions→libs/langchain_v1/langchain/agents/factory.py, mentions→_build_commands, mentions→create_agent, mentions→libs/langchain_v1/langchain/agents/middleware/model_call_limit.py, mentions→_build_limit_exceeded_message, mentions→libs/langchain_v1/langchain/agents/middleware/summarization.py, mentions→libs/langchain_v1/langchain/agents/middleware/tool_call_limit.py, mentions→_build_tool_message_content, mentions→_build_final_ai_message_content, mentions→libs/langchain/langchain_classic/agents/agent_toolkits/conversational_retrieval/openai_functions.py, mentions→create_conversational_retrieval_agent, mentions→libs/langchain/langchain_classic/agents/agent_toolkits/vectorstore/base.py, mentions→create_vectorstore_agent, mentions→create_vectorstore_router_agent, mentions→libs/langchain/langchain_classic/agents/agent.py, mentions→Agent, mentions→libs/langchain/langchain_classic/agents/json_chat/base.py, mentions→create_json_chat_agent, mentions→libs/langchain/langchain_classic/agents/xml/base.py, mentions→XMLAgent, mentions→create_xml_agent
+
+### libs/langchain/langchain_classic/agents/agent_toolkits/conversational_retrieval/openai_functions.py (file) [0.5, structural]
+- source: libs/langchain/langchain_classic/agents/agent_toolkits/conversational_retrieval/openai_functions.py
+- lang: py
+- exports: _get_default_system_message, create_conversational_retrieval_agent
+- imports: 
+- contentTerms: AgentExecutor, ChatOpenAI, FBT001, FBT002
+- edges: exports→create_conversational_retrieval_agent, defined_in→create_conversational_retrieval_agent, mentions→agents, mentions→agent
+
+### libs/langchain/langchain_classic/agents/json_chat/base.py (file) [0.5, structural]
+- source: libs/langchain/langchain_classic/agents/json_chat/base.py
+- lang: py
+- exports: create_json_chat_agent
+- imports: 
+- contentTerms: ("human", human),, ("system", system),, * `agent_scratchpad`: must be a MessagesPlaceholder. Contains previous, * `tool_names`: contains all tool names., * `tools`: contains descriptions and arguments for each tool., **Option #2:**, --------------------, E501, FBT001, FBT002, FORMAT, False, Here's an example:, INPUT, INSTRUCTIONS, JSON, LLM, MessagesPlaceholder("agent_scratchpad"),, MessagesPlaceholder("chat_history", optional=True),, NOTHING, Prompt:, RESPONSE, TEMPLATE_TOOL_RESPONSE, TOOLS, The prompt must have input keys:, True, USER, USER'S INPUT, agent actions and tool outputs as messages., agent_scratchpad, blob with a single action, and NOTHING else):, in the following schema:, prompt = ChatPromptTemplate.from_messages(, tool_names, tools, {input}'''
+- edges: exports→create_json_chat_agent, defined_in→create_json_chat_agent, mentions→agents, mentions→agent
+
+### libs/langchain/langchain_classic/agents/agent.py (file) [0.5, structural]
+- source: libs/langchain/langchain_classic/agents/agent.py
+- lang: py
+- exports: BaseSingleActionAgent, BaseMultiActionAgent, AgentOutputParser, MultiActionAgentOutputParser, RunnableAgent, RunnableMultiActionAgent, LLMSingleActionAgent, Agent, ExceptionTool, AgentExecutor
+- imports: 
+- contentTerms: """, """Async given input, decided what to do., """Base Multi Action Agent class.""", """Get allowed tools., """Given input, decided what to do., """Return Identifier of an agent type.""", """Return dictionary representation of agent.""", """Return logging kwargs for tool run.""", """Return response when agent has been stopped due to max iterations., """Return the input keys.""", """Return values of the agent.""", """Save the agent., "force", "generate", # Convert file to Path object., # Fetch dictionary to save, # `force` just returns a constant string, ) -> AgentFinish:, ) -> list[AgentAction] | AgentFinish:, **_: Any,, **kwargs: Any,, **kwargs: User inputs., .save_agent(...), @abstractmethod, @override, @property, AGENT_DEPRECATION_WARNING, ARG002, Actions specifying what tool to use., Agent, Agent finish object., AgentExecutor, AgentFinish, AgentOutputParser, Allowed tools., Args:, BaseMultiActionAgent, BaseSingleActionAgent, Example:, ExceptionTool
+- edges: exports→Agent, defined_in→Agent, mentions→agents, mentions→agent
+
+### _construct_responses_api_payload (function) [1, keyword]
+- signature: (messages: Sequence[BaseMessage], payload: dict) -> dict
+- params: messages, payload
+- edges: exports→libs/partners/openai/langchain_openai/chat_models/base.py, defined_in→libs/partners/openai/langchain_openai/chat_models/base.py, call→_construct_responses_api_input
+
+### _convert_agent_action_to_messages (function) [1, keyword]
+- signature: (agent_action: AgentAction,) -> Sequence[BaseMessage]
+- params: agent_action
+- edges: mentions→agents, mentions→agent
+
+## Omitted (11164 nodes)
+- 27 doc, 113 section, 2457 file, 4922 function, 1241 class, 75 dep, 2329 entity
+- Notable omissions:
+  - AGENTS.md [query-match]
+  - Project architecture and context [query-match]
+  - Core development principles [query-match]
+  - Model profiles [query-match]
+  - CI/CD infrastructure [query-match]
+

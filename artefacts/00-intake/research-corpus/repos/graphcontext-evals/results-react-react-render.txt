@@ -1,0 +1,214 @@
+# Project: react
+## Graph Summary
+4949 nodes, 45452 edges (28 selected)
+Types: 587 file, 27 doc, 175 section, 3238 function, 922 entity
+
+## Categories
+- **function** (19/3238): ensureScheduleIsScheduled, markRenderScheduled, isUnsafeClassRenderPhaseUpdate, ensureRootIsScheduled, unstable_toMatchRenderedOutput, isGestureRender, isAlreadyRendering, isRendering, setIsRendering, getIsRendering, isPreambleReady, checkIfRootIsPrerendering, IS_LEGACY_FB_SUPPORT_MODE, IS_EVENT_HANDLE_NON_MANAGED_NODE, IS_CAPTURE_PHASE, render, IS_NON_DELEGATED, IS_PASSIVE, firstScheduledRoot
+- **file** (9/587): packages/react-reconciler/src/ReactFiberDevToolsHook.js, packages/react-reconciler/src/ReactFiberRootScheduler.js, packages/react-reconciler/src/ReactFiberWorkLoop.js, packages/jest-react/src/JestReact.js, packages/react-reconciler/src/ReactFiberLane.js, packages/react-reconciler/src/ReactCurrentFiber.js, packages/react-dom-bindings/src/server/ReactFizzConfigDOM.js, packages/react-dom-bindings/src/events/EventSystemFlags.js, packages/react-dom/src/client/ReactDOMRootFB.js
+
+## Relationships
+- packages/jest-react/src/JestReact.js --[exports]--> unstable_toMatchRenderedOutput
+- unstable_toMatchRenderedOutput --[defined_in]--> packages/jest-react/src/JestReact.js
+- packages/react-dom-bindings/src/events/EventSystemFlags.js --[exports]--> IS_EVENT_HANDLE_NON_MANAGED_NODE
+- IS_EVENT_HANDLE_NON_MANAGED_NODE --[defined_in]--> packages/react-dom-bindings/src/events/EventSystemFlags.js
+- packages/react-dom-bindings/src/events/EventSystemFlags.js --[exports]--> IS_NON_DELEGATED
+- IS_NON_DELEGATED --[defined_in]--> packages/react-dom-bindings/src/events/EventSystemFlags.js
+- packages/react-dom-bindings/src/events/EventSystemFlags.js --[exports]--> IS_CAPTURE_PHASE
+- IS_CAPTURE_PHASE --[defined_in]--> packages/react-dom-bindings/src/events/EventSystemFlags.js
+- packages/react-dom-bindings/src/events/EventSystemFlags.js --[exports]--> IS_PASSIVE
+- IS_PASSIVE --[defined_in]--> packages/react-dom-bindings/src/events/EventSystemFlags.js
+- packages/react-dom-bindings/src/events/EventSystemFlags.js --[exports]--> IS_LEGACY_FB_SUPPORT_MODE
+- IS_LEGACY_FB_SUPPORT_MODE --[defined_in]--> packages/react-dom-bindings/src/events/EventSystemFlags.js
+- packages/react-dom-bindings/src/server/ReactFizzConfigDOM.js --[exports]--> isPreambleReady
+- isPreambleReady --[defined_in]--> packages/react-dom-bindings/src/server/ReactFizzConfigDOM.js
+- packages/react-dom/src/client/ReactDOMRootFB.js --[exports]--> render
+- render --[defined_in]--> packages/react-dom/src/client/ReactDOMRootFB.js
+- packages/react-reconciler/src/ReactCurrentFiber.js --[exports]--> isRendering
+- isRendering --[defined_in]--> packages/react-reconciler/src/ReactCurrentFiber.js
+- packages/react-reconciler/src/ReactCurrentFiber.js --[exports]--> setIsRendering
+- setIsRendering --[defined_in]--> packages/react-reconciler/src/ReactCurrentFiber.js
+- packages/react-reconciler/src/ReactCurrentFiber.js --[exports]--> getIsRendering
+- getIsRendering --[defined_in]--> packages/react-reconciler/src/ReactCurrentFiber.js
+- packages/react-reconciler/src/ReactFiberDevToolsHook.js --[exports]--> markRenderScheduled
+- markRenderScheduled --[defined_in]--> packages/react-reconciler/src/ReactFiberDevToolsHook.js
+- packages/react-reconciler/src/ReactFiberLane.js --[exports]--> checkIfRootIsPrerendering
+- checkIfRootIsPrerendering --[defined_in]--> packages/react-reconciler/src/ReactFiberLane.js
+- packages/react-reconciler/src/ReactFiberLane.js --[exports]--> isGestureRender
+- isGestureRender --[defined_in]--> packages/react-reconciler/src/ReactFiberLane.js
+- packages/react-reconciler/src/ReactFiberRootScheduler.js --[exports]--> firstScheduledRoot
+- firstScheduledRoot --[defined_in]--> packages/react-reconciler/src/ReactFiberRootScheduler.js
+- packages/react-reconciler/src/ReactFiberRootScheduler.js --[exports]--> ensureRootIsScheduled
+- ensureRootIsScheduled --[defined_in]--> packages/react-reconciler/src/ReactFiberRootScheduler.js
+- packages/react-reconciler/src/ReactFiberRootScheduler.js --[exports]--> ensureScheduleIsScheduled
+- ensureScheduleIsScheduled --[defined_in]--> packages/react-reconciler/src/ReactFiberRootScheduler.js
+- firstScheduledRoot --[call]--> ensureScheduleIsScheduled
+- ensureRootIsScheduled --[call]--> ensureScheduleIsScheduled
+- packages/react-reconciler/src/ReactFiberWorkLoop.js --[exports]--> isUnsafeClassRenderPhaseUpdate
+- isUnsafeClassRenderPhaseUpdate --[defined_in]--> packages/react-reconciler/src/ReactFiberWorkLoop.js
+- packages/react-reconciler/src/ReactFiberWorkLoop.js --[exports]--> isAlreadyRendering
+- isAlreadyRendering --[defined_in]--> packages/react-reconciler/src/ReactFiberWorkLoop.js
+
+## Node Details
+### ensureScheduleIsScheduled (function) [1, keyword: "is", "schedul"]
+- signature: ()
+- edges: exports→packages/react-reconciler/src/ReactFiberRootScheduler.js, defined_in→packages/react-reconciler/src/ReactFiberRootScheduler.js, call→firstScheduledRoot, call→ensureRootIsScheduled
+
+### markRenderScheduled (function) [1, keyword: "render", "schedul"]
+- signature: (lane: Lane): void
+- params: lane
+- edges: exports→packages/react-reconciler/src/ReactFiberDevToolsHook.js, defined_in→packages/react-reconciler/src/ReactFiberDevToolsHook.js
+
+### isUnsafeClassRenderPhaseUpdate (function) [1, keyword: "is", "render"]
+- signature: (fiber: Fiber): boolean
+- params: fiber
+- edges: exports→packages/react-reconciler/src/ReactFiberWorkLoop.js, defined_in→packages/react-reconciler/src/ReactFiberWorkLoop.js
+
+### ensureRootIsScheduled (function) [1, keyword: "is", "schedul"]
+- signature: (root: FiberRoot): void
+- params: root
+- edges: exports→packages/react-reconciler/src/ReactFiberRootScheduler.js, defined_in→packages/react-reconciler/src/ReactFiberRootScheduler.js, call→ensureScheduleIsScheduled
+
+### unstable_toMatchRenderedOutput (function) [1, keyword: "render", "output"]
+- signature: (root, expectedJSX)
+- params: root, expectedJSX
+- edges: exports→packages/jest-react/src/JestReact.js, defined_in→packages/jest-react/src/JestReact.js
+
+### isGestureRender (function) [1, keyword: "is", "render"]
+- signature: (lanes: Lanes): boolean
+- params: lanes
+- edges: exports→packages/react-reconciler/src/ReactFiberLane.js, defined_in→packages/react-reconciler/src/ReactFiberLane.js
+
+### isAlreadyRendering (function) [1, keyword: "is", "render"]
+- signature: ()
+- edges: exports→packages/react-reconciler/src/ReactFiberWorkLoop.js, defined_in→packages/react-reconciler/src/ReactFiberWorkLoop.js
+
+### isRendering (function) [1, keyword: "is", "render"]
+- signature: ()
+- edges: exports→packages/react-reconciler/src/ReactCurrentFiber.js, defined_in→packages/react-reconciler/src/ReactCurrentFiber.js
+
+### setIsRendering (function) [1, keyword: "is", "render"]
+- signature: (rendering: boolean)
+- params: rendering
+- edges: exports→packages/react-reconciler/src/ReactCurrentFiber.js, defined_in→packages/react-reconciler/src/ReactCurrentFiber.js
+
+### getIsRendering (function) [1, keyword: "is", "render"]
+- signature: ()
+- edges: exports→packages/react-reconciler/src/ReactCurrentFiber.js, defined_in→packages/react-reconciler/src/ReactCurrentFiber.js
+
+### isPreambleReady (function) [0.72, keyword: "is", "render"]
+- signature: (renderState: RenderState, // This means there are unfinished Suspense boundaries which could contain // a preamble. In the case of DOM we constrain valid programs to only having // one instance of each singleton so we can determine the preamble is ready // as long as we have chunks for each of these tags. hasPendingPreambles: boolean,): boolean
+- params: renderState
+- edges: exports→packages/react-dom-bindings/src/server/ReactFizzConfigDOM.js, defined_in→packages/react-dom-bindings/src/server/ReactFizzConfigDOM.js
+
+### checkIfRootIsPrerendering (function) [0.72, keyword: "is", "render"]
+- signature: (root: FiberRoot, renderLanes: Lanes,): boolean
+- params: root, renderLanes
+- edges: exports→packages/react-reconciler/src/ReactFiberLane.js, defined_in→packages/react-reconciler/src/ReactFiberLane.js
+
+### IS_LEGACY_FB_SUPPORT_MODE (function) [0.56, keyword: "is"]
+- edges: exports→packages/react-dom-bindings/src/events/EventSystemFlags.js, defined_in→packages/react-dom-bindings/src/events/EventSystemFlags.js
+
+### IS_EVENT_HANDLE_NON_MANAGED_NODE (function) [0.56, keyword: "is"]
+- edges: exports→packages/react-dom-bindings/src/events/EventSystemFlags.js, defined_in→packages/react-dom-bindings/src/events/EventSystemFlags.js
+
+### IS_CAPTURE_PHASE (function) [0.56, keyword: "is"]
+- edges: exports→packages/react-dom-bindings/src/events/EventSystemFlags.js, defined_in→packages/react-dom-bindings/src/events/EventSystemFlags.js
+
+### render (function) [0.56, keyword: "render"]
+- signature: (element: React$Element<any>, container: Container, callback: ?Function,): component(...props: any) | PublicInstance | null
+- params: element, container, callback
+- edges: exports→packages/react-dom/src/client/ReactDOMRootFB.js, defined_in→packages/react-dom/src/client/ReactDOMRootFB.js
+
+### IS_NON_DELEGATED (function) [0.56, keyword: "is"]
+- edges: exports→packages/react-dom-bindings/src/events/EventSystemFlags.js, defined_in→packages/react-dom-bindings/src/events/EventSystemFlags.js
+
+### packages/react-reconciler/src/ReactFiberDevToolsHook.js (file) [1, structural]
+- source: packages/react-reconciler/src/ReactFiberDevToolsHook.js
+- lang: js
+- exports: isDevToolsPresent, injectInternals, onScheduleRoot, onCommitRoot, onPostCommitRoot, onCommitUnmount, setIsStrictModeForDevtools, injectProfilingHooks, markCommitStarted, markCommitStopped, markComponentRenderStarted, markComponentRenderStopped, markComponentPassiveEffectMountStarted, markComponentPassiveEffectMountStopped, markComponentPassiveEffectUnmountStarted, markComponentPassiveEffectUnmountStopped, markComponentLayoutEffectMountStarted, markComponentLayoutEffectMountStopped, markComponentLayoutEffectUnmountStarted, markComponentLayoutEffectUnmountStopped, markComponentErrored, markComponentSuspended, markLayoutEffectsStarted, markLayoutEffectsStopped, markPassiveEffectsStarted, markPassiveEffectsStopped, markRenderStarted, markRenderYielded, markRenderStopped, markRenderScheduled, markForceUpdateScheduled, markStateUpdateScheduled
+- imports: ./ReactFiberLane, ./ReactInternalTypes, ./ReactEventPriorities, ./ReactFiberFlags, ./ReactEventPriorities, ./Scheduler
+- contentTerms: API, DOM, LICENSE, MIT, TODO, isDevToolsPresent
+- edges: exports→markRenderScheduled, defined_in→markRenderScheduled
+
+### IS_PASSIVE (function) [0.76, structural]
+- edges: exports→packages/react-dom-bindings/src/events/EventSystemFlags.js, defined_in→packages/react-dom-bindings/src/events/EventSystemFlags.js
+
+### packages/react-reconciler/src/ReactFiberRootScheduler.js (file) [0.72, structural]
+- source: packages/react-reconciler/src/ReactFiberRootScheduler.js
+- lang: js
+- exports: firstScheduledRoot, ensureRootIsScheduled, ensureScheduleIsScheduled, flushSyncWorkOnAllRoots, flushSyncWorkOnLegacyRootsOnly, requestTransitionLane, didCurrentEventScheduleTransition, markIndicatorHandled
+- imports: ./ReactInternalTypes, ./ReactFiberLane, ./ReactFiberLane, ./ReactFiberWorkLoop, ./ReactRootTags, ./Scheduler, ./ReactEventPriorities, ./ReactFiberConfig, ./ReactProfilerTimer, ./ReactFiberAsyncAction, ./ReactFiberAsyncAction
+- contentTerms: LICENSE, MIT, TODO, act, didTimeout, ensureRootIsScheduled, firstScheduledRoot, scheduleTaskForRootDuringMicrotask
+- edges: exports→firstScheduledRoot, defined_in→firstScheduledRoot, exports→ensureRootIsScheduled, defined_in→ensureRootIsScheduled, exports→ensureScheduleIsScheduled, defined_in→ensureScheduleIsScheduled
+
+### packages/react-reconciler/src/ReactFiberWorkLoop.js (file) [0.72, structural]
+- source: packages/react-reconciler/src/ReactFiberWorkLoop.js
+- lang: js
+- exports: NoContext, RenderContext, CommitContext, entangledRenderLanes, getWorkInProgressTransitions, addTransitionStartCallbackToPendingTransition, addMarkerProgressCallbackToPendingTransition, addMarkerIncompleteCallbackToPendingTransition, addMarkerCompleteCallbackToPendingTransition, addTransitionProgressCallbackToPendingTransition, addTransitionCompleteCallbackToPendingTransition, getRenderTargetTime, getWorkInProgressRoot, getCommittingRoot, getWorkInProgressRootRenderLanes, hasPendingCommitEffects, getRootWithPendingPassiveEffects, getPendingPassiveEffectsLanes, getPendingTransitionTypes, isWorkLoopSuspendedOnData, getCurrentTime, requestUpdateLane, requestDeferredLane, scheduleViewTransitionEvent, scheduleGestureTransitionEvent, peekDeferredLane, scheduleUpdateOnFiber, scheduleInitialHydrationOnRoot, isUnsafeClassRenderPhaseUpdate, performWorkOnRoot, queueRecoverableErrors, flushRoot, getExecutionContext, deferredUpdates, batchedUpdates, discreteUpdates, flushSyncFromReconciler, flushSyncWork, isAlreadyRendering, isInvalidExecutionContextForEventFunction, setEntangledRenderLanes, getEntangledRenderLanes, shouldRemainOnPreviousScreen, markRenderDerivedCause, markTransitionStarted, markCommitTimeOfFallback, markSkippedUpdateLanes, renderDidSuspend, renderDidSuspendDelayIfPossible, renderDidError, queueConcurrentError, renderHasNotSuspendedYet, markSpawnedRetryLane, flushPendingEffectsDelayed, flushPendingEffects, isAlreadyFailedLegacyErrorBoundary, markLegacyErrorBoundaryAsFailed, captureCommitPhaseError, attachPingListener, pingGestureRoot, restartGestureRoot, retryDehydratedSuspenseBoundary, resolveRetryWakeable, throwIfInfiniteUpdateLoopDetected, warnAboutUpdateOnNotYetMountedFiberInDEV, restorePendingUpdaters, setIsRunningInsertionEffect
+- imports: ./ReactInternalTypes, ./ReactFiberLane, ./ReactFiberActivityComponent, ./ReactFiberSuspenseComponent, ./ReactFiberHooks, ./ReactFiberTracingMarkerComponent, ./ReactFiberOffscreenComponent, ./ReactFiberConfig, ./ReactFiberRoot, ./ReactFiberViewTransitionComponent, ./Scheduler, ./ReactFiberPerformanceTrack, ./ReactFiberConfig, ./ReactFiber, ./ReactFiberShellHydration, ./ReactFiberHydrationContext, ./ReactTypeOfMode, ./ReactWorkTags, ./ReactRootTags, ./ReactFiberFlags, ./ReactFiberFlags, ./ReactFiberLane, ./ReactEventPriorities, ./ReactFiberTransition, ./ReactFiberBeginWork, ./ReactFiberCompleteWork, ./ReactFiberUnwindWork, ./ReactFiberThrow, ./ReactFiberCommitWork, ./ReactFiberCommitViewTransitions, ./ReactFiberCommitViewTransitions, ./ReactFiberApplyGesture, ./ReactFiberClassUpdateQueue, ./ReactFiberNewContext, ./ReactFiberHooks, ./ReactFiberAsyncDispatcher, ./ReactCapturedValue, ./ReactFiberConcurrentUpdates, ./ReactProfilerTimer, ./ReactStrictModeWarnings, ./ReactCurrentFiber, ./ReactFiberDevToolsHook, ./ReactTestSelectors, ./ReactFiberCacheComponent, ./ReactFiberAct, ./ReactFiberTracingMarkerComponent, ./ReactFiberThenable, ./ReactPostPaintCallback, ./ReactFiberSuspenseContext, ./ReactChildFiber, ./ReactFiberRootScheduler, ./ReactFiberLegacyContext, ./ReactFiberErrorLogger, ./ReactFiberGestureScheduler, ./ReactFiberTransitionTypes
+- contentTerms: %s, ABORTED_VIEW_TRANSITION_COMMIT, ANIMATION_STARTED_COMMIT, API, CPU, CSS, CommitContext, DELAYED_PASSIVE_COMMIT, DEV, FALLBACK_THROTTLE_MS, HTML, IMMEDIATE_COMMIT, LICENSE, MIT, NESTED_PASSIVE_UPDATE_LIMIT, NESTED_UPDATE_LIMIT, NOTE, NO_PENDING_EFFECTS, NoContext, PENDING_AFTER_MUTATION_PHASE, PENDING_GESTURE_ANIMATION_PHASE, PENDING_GESTURE_MUTATION_PHASE, PENDING_LAYOUT_PHASE, PENDING_MUTATION_PHASE, PENDING_PASSIVE_PHASE, PENDING_SPAWNED_WORK, PINGED_UPDATE, REACT_STRICT_MODE_TYPE, RENDER_TIMEOUT_MS, RenderContext, SPAWNED_UPDATE, Scheduler.runWithPriority, TODO, act, batchedUpdates, beginWork, completeRoot, completeUnitOfWork, component, componentDidCatch
+- edges: exports→isUnsafeClassRenderPhaseUpdate, defined_in→isUnsafeClassRenderPhaseUpdate, exports→isAlreadyRendering, defined_in→isAlreadyRendering
+
+### packages/jest-react/src/JestReact.js (file) [0.5, structural]
+- source: packages/jest-react/src/JestReact.js
+- lang: js
+- exports: unstable_toMatchRenderedOutput
+- imports: 
+- contentTerms: LICENSE, MIT, REACT_ELEMENT_TYPE, REACT_FRAGMENT_TYPE, fn
+- edges: exports→unstable_toMatchRenderedOutput, defined_in→unstable_toMatchRenderedOutput
+
+### packages/react-reconciler/src/ReactFiberLane.js (file) [0.5, structural]
+- source: packages/react-reconciler/src/ReactFiberLane.js
+- lang: js
+- exports: Lanes, Lane, LaneMap, TotalLanes, NoLanes, NoLane, SyncHydrationLane, SyncLane, SyncLaneIndex, InputContinuousHydrationLane, InputContinuousLane, DefaultHydrationLane, DefaultLane, SyncUpdateLanes, GestureLane, SomeTransitionLane, SomeRetryLane, SelectiveHydrationLane, IdleHydrationLane, IdleLane, OffscreenLane, DeferredLane, UpdateLanes, HydrationLanes, getLabelForLane, NoTimestamp, getNextLanes, getNextLanesToFlushSync, checkIfRootIsPrerendering, getEntangledLanes, markStarvedLanesAsExpired, getHighestPriorityPendingLanes, getLanesToRetrySynchronouslyOnError, includesSyncLane, includesNonIdleWork, includesOnlyRetries, includesOnlyNonUrgentLanes, includesOnlyTransitions, includesTransitionLane, includesRetryLane, includesIdleGroupLanes, includesOnlyHydrationLanes, includesOnlyOffscreenLanes, includesOnlyHydrationOrOffscreenLanes, includesOnlyViewTransitionEligibleLanes, includesOnlySuspenseyCommitEligibleLanes, includesLoadingIndicatorLanes, includesBlockingLane, includesExpiredLane, isBlockingLane, isTransitionLane, isGestureRender, claimNextTransitionUpdateLane, claimNextTransitionDeferredLane, claimNextRetryLane, getHighestPriorityLane, pickArbitraryLane, includesSomeLane, isSubsetOfLanes, mergeLanes, removeLanes, intersectLanes, laneToLanes, higherPriorityLane, createLaneMap, markRootUpdated, markRootSuspended, markRootPinged, markRootFinished, markRootEntangled, upgradePendingLanesToSync, markHiddenUpdate, getBumpedLaneForHydration, getBumpedLaneForHydrationByLane, addFiberToLanesMap, movePendingFibersToMemoized, addTransitionToLanesMap, getTransitionsForLanes, clearTransitionsForLanes, getGroupNameOfHighestPriorityLane
+- imports: ./ReactInternalTypes, ./ReactFiberConcurrentUpdates, ./ReactFiberDevToolsHook, ./clz32, ./ReactRootTags
+- contentTerms: CPU, DefaultHydrationLane, DefaultLane, DeferredLane, GestureLane, HydrationLanes, IdleHydrationLane, IdleLane, InputContinuousHydrationLane, InputContinuousLane, LICENSE, MIT, NOTE, NoLane, NoLanes, NoTimestamp, OffscreenLane, SelectiveHydrationLane, SomeRetryLane, SomeTransitionLane, SyncHydrationLane, SyncLane, SyncLaneIndex, SyncUpdateLanes, TODO, TotalLanes, UpdateLanes, subtreeLanes, updateDeferredValueImpl
+- edges: exports→checkIfRootIsPrerendering, defined_in→checkIfRootIsPrerendering, exports→isGestureRender, defined_in→isGestureRender
+
+### packages/react-reconciler/src/ReactCurrentFiber.js (file) [0.5, structural]
+- source: packages/react-reconciler/src/ReactCurrentFiber.js
+- lang: js
+- exports: current, isRendering, getCurrentFiberOwnerNameInDevOrNull, runWithFiberInDEV, resetCurrentFiber, setCurrentFiber, setIsRendering, getIsRendering
+- imports: ./ReactInternalTypes, ./ReactFiberComponentStack
+- contentTerms: LICENSE, MIT, TODO, current, isRendering
+- edges: exports→isRendering, defined_in→isRendering, exports→setIsRendering, defined_in→setIsRendering, exports→getIsRendering, defined_in→getIsRendering
+
+### packages/react-dom-bindings/src/server/ReactFizzConfigDOM.js (file) [0.5, structural]
+- source: packages/react-dom-bindings/src/server/ReactFizzConfigDOM.js
+- lang: js
+- exports: HeadersDescriptor, isPrimaryRenderer, supportsClientAPIs, StreamingFormat, InstructionState, RenderState, ResumableState, BootstrapScriptDescriptor, ExternalRuntimeScript, createRenderState, resumeRenderState, createResumableState, resetResumableState, completeResumableState, PreambleState, createPreambleState, ROOT_HTML_MODE, FormatContext, canHavePreamble, createRootFormatContext, getChildFormatContext, getSuspenseFallbackFormatContext, getSuspenseContentFormatContext, getViewTransitionFormatContext, isPreambleContext, makeId, pushTextInstance, pushSegmentFinale, pushFormStateMarkerIsMatching, pushFormStateMarkerIsNotMatching, doctypeChunk, pushStartInstance, pushEndInstance, hoistPreambleState, isPreambleReady, writeCompletedRoot, writePlaceholder, pushStartActivityBoundary, pushEndActivityBoundary, writeStartCompletedSuspenseBoundary, writeStartPendingSuspenseBoundary, writeStartClientRenderedSuspenseBoundary, writeEndCompletedSuspenseBoundary, writeEndPendingSuspenseBoundary, writeEndClientRenderedSuspenseBoundary, writeStartSegment, writeEndSegment, writeCompletedSegmentInstruction, writeCompletedBoundaryInstruction, writeClientRenderBoundaryInstruction, writeHoistablesForBoundary, writePreambleStart, writePreambleEnd, writeHoistables, writePostamble, Resource, HoistableState, StyleQueue, createHoistableState, hoistHoistables, hasSuspenseyContent, emitEarlyPreloads, TransitionStatus, NotPendingTransition
+- imports: ../shared/ReactDOMFormActions, ../shared/isAttributeNameSafe, ../shared/isUnitlessNumber, ../shared/getAttributeAlias, ../shared/ReactControlledValuePropTypes, ../shared/ReactDOMInvalidARIAHook, ../shared/ReactDOMNullInputValuePropHook, ../shared/ReactDOMUnknownPropertyHook, ../shared/warnValidStyle, ../shared/crossOriginStrings, ./escapeTextForBrowser, ../shared/hyphenateStyleName, ../shared/sanitizeURL, ./fizz-instruction-set/ReactDOMFizzInstructionSetInlineCodeStrings, ../shared/ReactDOMResourceValidation, ../shared/ReactDOMFormActions
+- contentTerms: ${'input'} is a self-closing tag and must neither have \, ${'link'} is a self-closing tag and must neither have \, ${prefix}${s === 's' ? '\\73 ' : '\\53 '}${suffix}, ${prefix}${s === 's' ? '\\u0073' : '\\u0053'}${suffix}, ${tag} is a self-closing tag and must neither have \, %s, '} tag may only be rendered once., ; crossorigin="${escapedCrossOrigin}", <${escapedHref}>; rel=dns-prefetch, <${escapedHref}>; rel=preconnect, <${escapedHref}>; rel=preload; as="${escapedAs}", <link rel="stylesheet" .../>, APPEARING_SCOPE, CSP, CSS, DEFAULT_HEADERS_CAPACITY_IN_UTF16_CODE_UNITS, DEV, DOCTYPE, DOM, ENTER_SCOPE, EXISTS, EXIT_SCOPE, FALLBACK_SCOPE, FORM_ACTION, HTML, HTML5, HTML_COLGROUP_MODE, HTML_HEAD_MODE, HTML_HTML_MODE, HTML_MODE, HTML_TABLE_BODY_MODE, HTML_TABLE_MODE, HTML_TABLE_ROW_MODE, HTTP, Invalid tag: ${tag}, JSON, JSX, LATE, LICENSE, MATHML_MODE
+- edges: exports→isPreambleReady, defined_in→isPreambleReady
+
+### packages/react-dom-bindings/src/events/EventSystemFlags.js (file) [0.5, structural]
+- source: packages/react-dom-bindings/src/events/EventSystemFlags.js
+- lang: js
+- exports: EventSystemFlags, IS_EVENT_HANDLE_NON_MANAGED_NODE, IS_NON_DELEGATED, IS_CAPTURE_PHASE, IS_PASSIVE, IS_LEGACY_FB_SUPPORT_MODE, SHOULD_NOT_DEFER_CLICK_FOR_FB_SUPPORT_MODE, SHOULD_NOT_PROCESS_POLYFILL_EVENT_PLUGINS
+- imports: 
+- contentTerms: IS_CAPTURE_PHASE, IS_EVENT_HANDLE_NON_MANAGED_NODE, IS_LEGACY_FB_SUPPORT_MODE, IS_NON_DELEGATED, IS_PASSIVE, LEGACY_FB_SUPPORT, LICENSE, MIT, SHOULD_NOT_DEFER_CLICK_FOR_FB_SUPPORT_MODE, SHOULD_NOT_PROCESS_POLYFILL_EVENT_PLUGINS
+- edges: exports→IS_EVENT_HANDLE_NON_MANAGED_NODE, defined_in→IS_EVENT_HANDLE_NON_MANAGED_NODE, exports→IS_NON_DELEGATED, defined_in→IS_NON_DELEGATED, exports→IS_CAPTURE_PHASE, defined_in→IS_CAPTURE_PHASE, exports→IS_PASSIVE, defined_in→IS_PASSIVE, exports→IS_LEGACY_FB_SUPPORT_MODE, defined_in→IS_LEGACY_FB_SUPPORT_MODE
+
+### packages/react-dom/src/client/ReactDOMRootFB.js (file) [0.5, structural]
+- source: packages/react-dom/src/client/ReactDOMRootFB.js
+- lang: js
+- exports: createRoot, hydrateRoot, findDOMNode, render, unmountComponentAtNode
+- imports: ./ReactDOMRoot, ./ReactDOMRoot
+- contentTerms: API, COMMENT_NODE, DOCUMENT_NODE, DOM, ELEMENT_NODE, LICENSE, MIT, TODO, callback, delete container._reactRootContainer
+- edges: exports→render, defined_in→render
+
+### firstScheduledRoot (function) [1, keyword]
+- signature: (root: FiberRoot): void
+- params: root
+- edges: exports→packages/react-reconciler/src/ReactFiberRootScheduler.js, defined_in→packages/react-reconciler/src/ReactFiberRootScheduler.js, call→ensureScheduleIsScheduled
+
+## Omitted (4921 nodes)
+- 578 file, 27 doc, 175 section, 3219 function, 922 entity
+- Notable omissions:
+  - CHANGELOG.md [query-match]
+  - 19.2.0 (October 1st, 2025) [query-match]
+  - 19.1.0 (March 28, 2025) [query-match]
+  - 19.0.0 (December 5, 2024) [query-match]
+  - 18.3.0 (April 25, 2024) [query-match]
+

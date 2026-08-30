@@ -71,6 +71,7 @@ polling is the fallback the bakeoff has to *beat*, not the default it starts fro
 00-intake/          raw sources + MANIFEST (what we have, where it came from, how trustworthy)
   transcript/       raw talk text — gitignored, see SOURCES.md
   research-corpus/  artifacts, repo extracts, session index, by topic
+                    REPO-FINDINGS.md maps repo evidence onto the ledger's silences
 01-ledger/ … 06-spec-kit/   the six layers
 07-substrate/       agent-native environment + friction inventory
 prompts/            the master chain that produces layers 0–5

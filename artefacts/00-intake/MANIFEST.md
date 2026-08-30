@@ -56,11 +56,28 @@ on now. All are readable at any time.
 To add any of them: read the artifact, then re-run the extractor in
 `research-corpus/artifacts/` — it processes every saved `artifact-*.html` it finds.
 
-## Repositories — pointer only
+## Repositories — first pass done
 
-98 repos are reachable. Clustered by relevance in `research-corpus/REPO-INDEX.md`. None cloned
-yet: cloning ~25 repos and extracting their docs is a substantial pass of its own and belongs
-in the next session, scoped to READMEs/`docs/`/ADRs rather than source trees.
+98 repos are reachable, clustered by relevance in `research-corpus/REPO-INDEX.md`.
+
+**Four cloned and extracted** (2026-08-30), chosen to attack the ledger's largest gap — the
+unspecified librarian. Docs only (`*.md`, `*.txt`); source trees were not copied.
+
+| Repo | Files | Words | Carries |
+|---|---|---|---|
+| `holomem-strategy` | 55 | 33,862 | whitepaper, PRDs, run summaries, integration architecture |
+| `graphcontext-evals` | 9 | 15,573 | retrieval evals against 4 OSS codebases, 8 scored queries |
+| `holomem-v0` | 16 | 13,418 | V0 experiment reports, V1 architecture spec |
+| `recall` | 10 | 2,593 | API docs, benchmarks, competitor matrix, WHY-NOT-RAG |
+
+**Total: 65,446 words** in `research-corpus/repos/`.
+
+Findings mapped against the ledger's nine silences: **`research-corpus/REPO-FINDINGS.md`** —
+read this before Stage 1. Three silences answered, two partially, one (L-53, triggering)
+untouched.
+
+Highest-value repos still uncloned: `hce` and `hce-middleware` (the engine under `recall`),
+then the loops cluster for L-53.
 
 ## Sessions — pointer only, and why
 

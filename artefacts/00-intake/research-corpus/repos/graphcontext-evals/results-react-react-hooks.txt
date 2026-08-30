@@ -1,0 +1,230 @@
+# Project: react
+## Graph Summary
+4949 nodes, 45452 edges (28 selected)
+Types: 587 file, 27 doc, 175 section, 3238 function, 922 entity
+
+## Categories
+- **file** (10/587): packages/eslint-plugin-react-hooks/src/rules/RulesOfHooks.ts, packages/eslint-plugin-react-hooks/src/code-path-analysis/code-path-analyzer.js, packages/eslint-plugin-react-hooks/src/index.ts, packages/eslint-plugin-react-hooks/src/shared/Utils.ts, packages/react-reconciler/src/ReactFiberHooks.js, packages/react-reconciler/src/ReactHookEffectTags.js, packages/react-reconciler/src/ReactFiberCommitEffects.js, packages/react-reconciler/src/ReactFiberConcurrentUpdates.js, packages/shared/forks/ReactFeatureFlags.test-renderer.native-fb.js, packages/shared/forks/ReactFeatureFlags.native-fb.js
+- **function** (17/3238): Hook, HookFlags, commitHookEffectListUnmount, commitHookLayoutUnmountEffects, commitHookPassiveUnmountEffects, renderTransitionAwareHostComponentWithHooks, commitHookEffectListMount, commitHookPassiveMountEffects, enqueueConcurrentHookUpdateAndEagerlyBailout, commitHookLayoutEffects, enableProfilerCommitHooks, enqueueConcurrentHookUpdate, renderWithHooks, replaySuspendedComponentWithHooks, enableProfilerCommitHooks, getAdditionalEffectHooksFromSettings, checkDidRenderIdHook
+- **entity** (1/922): analysis
+
+## Relationships
+- packages/eslint-plugin-react-hooks/src/index.ts --[imports]--> packages/eslint-plugin-react-hooks/src/rules/RulesOfHooks.ts
+- packages/eslint-plugin-react-hooks/src/rules/RulesOfHooks.ts --[imports]--> packages/eslint-plugin-react-hooks/src/shared/Utils.ts
+- packages/eslint-plugin-react-hooks/src/shared/Utils.ts --[exports]--> getAdditionalEffectHooksFromSettings
+- getAdditionalEffectHooksFromSettings --[defined_in]--> packages/eslint-plugin-react-hooks/src/shared/Utils.ts
+- packages/react-reconciler/src/ReactFiberCommitEffects.js --[exports]--> commitHookLayoutEffects
+- commitHookLayoutEffects --[defined_in]--> packages/react-reconciler/src/ReactFiberCommitEffects.js
+- packages/react-reconciler/src/ReactFiberCommitEffects.js --[exports]--> commitHookLayoutUnmountEffects
+- commitHookLayoutUnmountEffects --[defined_in]--> packages/react-reconciler/src/ReactFiberCommitEffects.js
+- packages/react-reconciler/src/ReactFiberCommitEffects.js --[exports]--> commitHookEffectListMount
+- commitHookEffectListMount --[defined_in]--> packages/react-reconciler/src/ReactFiberCommitEffects.js
+- packages/react-reconciler/src/ReactFiberCommitEffects.js --[exports]--> commitHookEffectListUnmount
+- commitHookEffectListUnmount --[defined_in]--> packages/react-reconciler/src/ReactFiberCommitEffects.js
+- packages/react-reconciler/src/ReactFiberCommitEffects.js --[exports]--> commitHookPassiveMountEffects
+- commitHookPassiveMountEffects --[defined_in]--> packages/react-reconciler/src/ReactFiberCommitEffects.js
+- packages/react-reconciler/src/ReactFiberCommitEffects.js --[exports]--> commitHookPassiveUnmountEffects
+- commitHookPassiveUnmountEffects --[defined_in]--> packages/react-reconciler/src/ReactFiberCommitEffects.js
+- commitHookLayoutEffects --[call]--> commitHookEffectListMount
+- commitHookLayoutUnmountEffects --[call]--> commitHookEffectListUnmount
+- commitHookPassiveMountEffects --[call]--> commitHookEffectListMount
+- commitHookPassiveUnmountEffects --[call]--> commitHookEffectListUnmount
+- packages/react-reconciler/src/ReactFiberConcurrentUpdates.js --[exports]--> enqueueConcurrentHookUpdate
+- enqueueConcurrentHookUpdate --[defined_in]--> packages/react-reconciler/src/ReactFiberConcurrentUpdates.js
+- packages/react-reconciler/src/ReactFiberConcurrentUpdates.js --[exports]--> enqueueConcurrentHookUpdateAndEagerlyBailout
+- enqueueConcurrentHookUpdateAndEagerlyBailout --[defined_in]--> packages/react-reconciler/src/ReactFiberConcurrentUpdates.js
+- packages/react-reconciler/src/ReactFiberHooks.js --[exports]--> Hook
+- Hook --[defined_in]--> packages/react-reconciler/src/ReactFiberHooks.js
+- packages/react-reconciler/src/ReactFiberHooks.js --[exports]--> renderWithHooks
+- renderWithHooks --[defined_in]--> packages/react-reconciler/src/ReactFiberHooks.js
+- packages/react-reconciler/src/ReactFiberHooks.js --[exports]--> replaySuspendedComponentWithHooks
+- replaySuspendedComponentWithHooks --[defined_in]--> packages/react-reconciler/src/ReactFiberHooks.js
+- packages/react-reconciler/src/ReactFiberHooks.js --[exports]--> renderTransitionAwareHostComponentWithHooks
+- renderTransitionAwareHostComponentWithHooks --[defined_in]--> packages/react-reconciler/src/ReactFiberHooks.js
+- packages/react-reconciler/src/ReactFiberHooks.js --[exports]--> checkDidRenderIdHook
+- checkDidRenderIdHook --[defined_in]--> packages/react-reconciler/src/ReactFiberHooks.js
+- renderTransitionAwareHostComponentWithHooks --[call]--> renderWithHooks
+- packages/react-reconciler/src/ReactHookEffectTags.js --[exports]--> HookFlags
+- HookFlags --[defined_in]--> packages/react-reconciler/src/ReactHookEffectTags.js
+- packages/shared/forks/ReactFeatureFlags.native-fb.js --[exports]--> enableProfilerCommitHooks
+- enableProfilerCommitHooks --[defined_in]--> packages/shared/forks/ReactFeatureFlags.native-fb.js
+- packages/shared/forks/ReactFeatureFlags.test-renderer.native-fb.js --[exports]--> enableProfilerCommitHooks
+- enableProfilerCommitHooks --[defined_in]--> packages/shared/forks/ReactFeatureFlags.test-renderer.native-fb.js
+- packages/eslint-plugin-react-hooks/src/code-path-analysis/code-path-analyzer.js --[mentions]--> analysis
+
+## Node Details
+### packages/eslint-plugin-react-hooks/src/rules/RulesOfHooks.ts (file) [1, keyword: "are", "hook"]
+- source: packages/eslint-plugin-react-hooks/src/rules/RulesOfHooks.ts
+- lang: ts
+- exports: 
+- imports: ../code-path-analysis/code-path-analyzer, ../shared/Utils
+- contentTerms: ${fn}\, ): bigint {, ): number {, );, * Count the number of code paths from this segment to the end of the, * For example:, * Gets the shortest path length to the start of a code path., * Populates `cyclic` with cyclic segments., * Segments 1 and 2 have one path to the beginning of `MyComponent` and, * Segments 2 and 3 have one path to the end of `MyComponent` and, * There are two paths from segment 2 to the code path start. One, * There is only one path from segment 1 to the code path start. Its, * could have either taken the path of segment 1 or segment 2., * either take the path of segment 1 or segment 2., * function. For example:, * length is one so that is the shortest path., * segment 1 has two paths to the end of `MyComponent` since we could, * segment 3 has two paths to the beginning of `MyComponent` since we, * so we would return that., * start with a length of one. The shortest path has a length of one, * through segment 1 with a length of two and another directly to the, */, /**, //, // Compute `length` and cache it. Guarding against cycles., // Compute the earliest finalizer level using information from the, // Count all code paths to the end of our component/hook. Also primes, // Count all the paths from the start of our code path to the end of, // Gets the function name for our code path. If the function name is, // If `length` is null then we found a cycle! Return infinity since, // If `pathList` includes the current segment then we've found a cycle!, // If our segment is a final segment itself then siblings could, // If our segment is reachable then there should be at least one path, // If there are any final segments with a shorter path to start then, // Make sure all React Hooks pass our lint invariants. Log warnings, // NOTE: We could report here that the hook is not reachable, but, // This is a valid code path for React hooks if we are directly in a React, // We have a cached `length`. Return it., // We have a cached `paths`. Return it., // We need to fill `cyclic` with all segments inside cycle
+- edges: imports→packages/eslint-plugin-react-hooks/src/index.ts, imports→packages/eslint-plugin-react-hooks/src/shared/Utils.ts
+
+### packages/eslint-plugin-react-hooks/src/code-path-analysis/code-path-analyzer.js (file) [1, keyword: "hook", "implement"]
+- source: packages/eslint-plugin-react-hooks/src/code-path-analysis/code-path-analyzer.js
+- lang: js
+- exports: 
+- imports: 
+- contentTerms: AST, AssignmentPattern:exit, CodePathAnalyzer, ConditionalExpression:exit, Foo, IfStatement:exit, SwitchCase, alternate, arguments.length == 0, arguments.length >= 1, break, case, cases, consequent, default, else, enterNode, false, field, implements, leaveNode, left, node, null, parent.consequent, popForkContext(), postprocess, preprocess, right, test, to, true, try, undefined, while (true) {}
+- edges: mentions→analysis
+
+### Hook (function) [0.96, keyword: "hook"]
+- signature: (() => void)
+- edges: exports→packages/react-reconciler/src/ReactFiberHooks.js, defined_in→packages/react-reconciler/src/ReactFiberHooks.js
+
+### HookFlags (function) [0.87, keyword: "hook"]
+- signature: (not the clean-up)
+- params: not
+- docstring: Copyright (c) Meta Platforms, Inc. and affiliates. This source code is licensed under the MIT license found in the LICENSE file in the root directory of this source tree.
+- edges: exports→packages/react-reconciler/src/ReactHookEffectTags.js, defined_in→packages/react-reconciler/src/ReactHookEffectTags.js
+
+### commitHookEffectListUnmount (function) [0.87, keyword: "hook"]
+- signature: (flags: HookFlags, finishedWork: Fiber, nearestMountedAncestor: Fiber | null,)
+- params: flags, finishedWork, nearestMountedAncestor
+- edges: exports→packages/react-reconciler/src/ReactFiberCommitEffects.js, defined_in→packages/react-reconciler/src/ReactFiberCommitEffects.js, call→commitHookLayoutUnmountEffects, call→commitHookPassiveUnmountEffects
+
+### commitHookLayoutUnmountEffects (function) [0.87, keyword: "hook"]
+- signature: (finishedWork: Fiber, nearestMountedAncestor: null | Fiber, hookFlags: HookFlags,)
+- params: finishedWork, nearestMountedAncestor, hookFlags
+- edges: exports→packages/react-reconciler/src/ReactFiberCommitEffects.js, defined_in→packages/react-reconciler/src/ReactFiberCommitEffects.js, call→commitHookEffectListUnmount
+
+### commitHookPassiveUnmountEffects (function) [0.87, keyword: "hook"]
+- signature: (finishedWork: Fiber, nearestMountedAncestor: null | Fiber, hookFlags: HookFlags,)
+- params: finishedWork, nearestMountedAncestor, hookFlags
+- edges: exports→packages/react-reconciler/src/ReactFiberCommitEffects.js, defined_in→packages/react-reconciler/src/ReactFiberCommitEffects.js, call→commitHookEffectListUnmount
+
+### renderTransitionAwareHostComponentWithHooks (function) [0.87, keyword: "hook"]
+- signature: (current: Fiber | null, workInProgress: Fiber, lanes: Lanes,): TransitionStatus
+- params: current, workInProgress, lanes
+- edges: exports→packages/react-reconciler/src/ReactFiberHooks.js, defined_in→packages/react-reconciler/src/ReactFiberHooks.js, call→renderWithHooks
+
+### commitHookEffectListMount (function) [0.87, keyword: "hook"]
+- signature: (flags: HookFlags, finishedWork: Fiber,)
+- params: flags, finishedWork
+- edges: exports→packages/react-reconciler/src/ReactFiberCommitEffects.js, defined_in→packages/react-reconciler/src/ReactFiberCommitEffects.js, call→commitHookLayoutEffects, call→commitHookPassiveMountEffects
+
+### commitHookPassiveMountEffects (function) [0.87, keyword: "hook"]
+- signature: (finishedWork: Fiber, hookFlags: HookFlags,)
+- params: finishedWork, hookFlags
+- edges: exports→packages/react-reconciler/src/ReactFiberCommitEffects.js, defined_in→packages/react-reconciler/src/ReactFiberCommitEffects.js, call→commitHookEffectListMount
+
+### enqueueConcurrentHookUpdateAndEagerlyBailout (function) [0.87, keyword: "hook"]
+- signature: (fiber: Fiber, queue: HookQueue<S, A>, update: HookUpdate<S, A>,): void
+- params: fiber, queue, update
+- edges: exports→packages/react-reconciler/src/ReactFiberConcurrentUpdates.js, defined_in→packages/react-reconciler/src/ReactFiberConcurrentUpdates.js
+
+### commitHookLayoutEffects (function) [0.87, keyword: "hook"]
+- signature: (finishedWork: Fiber, hookFlags: HookFlags,)
+- params: finishedWork, hookFlags
+- edges: exports→packages/react-reconciler/src/ReactFiberCommitEffects.js, defined_in→packages/react-reconciler/src/ReactFiberCommitEffects.js, call→commitHookEffectListMount
+
+### enableProfilerCommitHooks (function) [0.87, keyword: "hook"]
+- signature: ((((null: any): ExportsType): FeatureFlagsType): ExportsType)
+- edges: exports→packages/shared/forks/ReactFeatureFlags.test-renderer.native-fb.js, defined_in→packages/shared/forks/ReactFeatureFlags.test-renderer.native-fb.js
+
+### enqueueConcurrentHookUpdate (function) [0.87, keyword: "hook"]
+- signature: (fiber: Fiber, queue: HookQueue<S, A>, update: HookUpdate<S, A>, lane: Lane,): FiberRoot | null
+- params: fiber, queue, update, lane
+- edges: exports→packages/react-reconciler/src/ReactFiberConcurrentUpdates.js, defined_in→packages/react-reconciler/src/ReactFiberConcurrentUpdates.js
+
+### renderWithHooks (function) [0.87, keyword: "hook"]
+- signature: (current: Fiber | null, workInProgress: Fiber, Component: (p: Props, arg: SecondArg) => any, props: Props, secondArg: SecondArg, nextRenderLanes: Lanes,): any
+- params: current, workInProgress, Component
+- edges: exports→packages/react-reconciler/src/ReactFiberHooks.js, defined_in→packages/react-reconciler/src/ReactFiberHooks.js, call→renderTransitionAwareHostComponentWithHooks
+
+### replaySuspendedComponentWithHooks (function) [0.87, keyword: "hook"]
+- signature: (current: Fiber | null, workInProgress: Fiber, Component: (p: Props, arg: SecondArg) => any, props: Props, secondArg: SecondArg,): any
+- params: current, workInProgress, Component
+- edges: exports→packages/react-reconciler/src/ReactFiberHooks.js, defined_in→packages/react-reconciler/src/ReactFiberHooks.js
+
+### enableProfilerCommitHooks (function) [0.87, keyword: "hook"]
+- signature: ((((null: any): ExportsType): FeatureFlagsType): ExportsType)
+- edges: exports→packages/shared/forks/ReactFeatureFlags.native-fb.js, defined_in→packages/shared/forks/ReactFeatureFlags.native-fb.js
+
+### packages/eslint-plugin-react-hooks/src/index.ts (file) [1, structural]
+- source: packages/eslint-plugin-react-hooks/src/index.ts
+- lang: ts
+- exports: 
+- imports: ./rules/ExhaustiveDeps, ./shared/ReactCompiler, ./rules/RulesOfHooks
+- contentTerms: LICENSE, MIT, react-hooks/${name}, react-hooks/${string}
+- edges: imports→packages/eslint-plugin-react-hooks/src/rules/RulesOfHooks.ts
+
+### packages/eslint-plugin-react-hooks/src/shared/Utils.ts (file) [1, structural]
+- source: packages/eslint-plugin-react-hooks/src/shared/Utils.ts
+- lang: ts
+- exports: getAdditionalEffectHooksFromSettings
+- imports: 
+- contentTerms: LICENSE, MIT, SETTINGS_ADDITIONAL_EFFECT_HOOKS_KEY, SETTINGS_KEY
+- edges: imports→packages/eslint-plugin-react-hooks/src/rules/RulesOfHooks.ts, exports→getAdditionalEffectHooksFromSettings, defined_in→getAdditionalEffectHooksFromSettings
+
+### packages/react-reconciler/src/ReactFiberHooks.js (file) [1, structural]
+- source: packages/react-reconciler/src/ReactFiberHooks.js
+- lang: js
+- exports: Update, UpdateQueue, Hook, Effect, FunctionComponentUpdateQueue, renderWithHooks, replaySuspendedComponentWithHooks, renderTransitionAwareHostComponentWithHooks, TransitionAwareHostComponent, checkDidRenderIdHook, bailoutHooks, resetHooksAfterThrow, resetHooksOnUnwind, startHostTransition, requestFormReset, ContextOnlyDispatcher
+- imports: ./ReactInternalTypes, ./ReactFiberLane, ./ReactHookEffectTags, ./ReactFiberFlags, ./ReactFiberConfig, ./ReactFiberGestureScheduler, ./ReactFiberConfig, ./ReactTypeOfMode, ./ReactFiberLane, ./ReactEventPriorities, ./ReactFiberNewContext, ./ReactWorkTags, ./ReactFiberFlags, ./ReactHookEffectTags, ./ReactFiberWorkLoop, ./ReactFiberBeginWork, ./ReactFiberHydrationContext, ./ReactFiberDevToolsHook, ./ReactProfilerTimer, ./ReactFiberCacheComponent, ./ReactFiberClassUpdateQueue, ./ReactFiberConcurrentUpdates, ./ReactFiberTreeContext, ./Scheduler, ./ReactFiberThenable, ./ReactFiberThenable, ./ReactFiberAsyncAction, ./ReactFiberRootScheduler, ./ReactFiberHiddenContext, ./ReactFiberTransition, ./ReactFiberCallUserSpace, ./ReactFiberGestureScheduler
+- contentTerms: ${i + 1}. ${oldHookName}, %s, 'use client', <${componentName}>, API, ContextOnlyDispatcher, DEV, DOM, GCC, LICENSE, MIT, NOT, NOTE, OTOH, REACT_CONTEXT_TYPE, REACT_MEMO_CACHE_SENTINEL, RE_RENDER_LIMIT, RSC, TODO, [${nextDeps.join(', ')}], [${prevDeps.join(', ')}], action, actionNode, actionQueue, arguments, await, didScheduleRenderPhaseUpdate, enableNoCloningMemoCache, finishedState, formAction, initialValue, node.action, numberOfReRenders, onSubmit, queue.lanes, readContext, start, startTransition, undefined, use
+- edges: exports→Hook, defined_in→Hook, exports→renderWithHooks, defined_in→renderWithHooks, exports→replaySuspendedComponentWithHooks, defined_in→replaySuspendedComponentWithHooks, exports→renderTransitionAwareHostComponentWithHooks, defined_in→renderTransitionAwareHostComponentWithHooks, exports→checkDidRenderIdHook, defined_in→checkDidRenderIdHook
+
+### packages/react-reconciler/src/ReactHookEffectTags.js (file) [1, structural]
+- source: packages/react-reconciler/src/ReactHookEffectTags.js
+- lang: js
+- exports: HookFlags, NoFlags, HasEffect, Insertion, Layout, Passive
+- imports: 
+- contentTerms: HasEffect, Insertion, LICENSE, Layout, MIT, NoFlags, Passive
+- edges: exports→HookFlags, defined_in→HookFlags
+
+### analysis (entity) [0.91, bridge]
+- mentions: 8
+- edges: mentions→packages/eslint-plugin-react-hooks/src/code-path-analysis/code-path-analyzer.js
+
+### packages/react-reconciler/src/ReactFiberCommitEffects.js (file) [0.5, structural]
+- source: packages/react-reconciler/src/ReactFiberCommitEffects.js
+- lang: js
+- exports: commitHookLayoutEffects, commitHookLayoutUnmountEffects, commitHookEffectListMount, commitHookEffectListUnmount, commitHookPassiveMountEffects, commitHookPassiveUnmountEffects, commitClassLayoutLifecycles, commitClassDidMount, commitClassCallbacks, commitClassHiddenCallbacks, commitRootCallbacks, commitClassSnapshot, safelyCallComponentWillUnmount, safelyAttachRef, safelyDetachRef, commitProfilerUpdate, commitProfilerPostCommit
+- imports: ./ReactInternalTypes, ./ReactFiberClassUpdateQueue, ./ReactFiberHooks, ./ReactHookEffectTags, ./ReactFiberConfig, ./ReactFiberViewTransitionComponent, ./ReactFiberViewTransitionComponent, ./ReactWorkTags, ./ReactFiberFlags, ./ReactFiberClassComponent, ./ReactProfilerTimer, ./ReactTypeOfMode, ./ReactFiberClassUpdateQueue, ./ReactFiberConfig, ./ReactFiberWorkLoop, ./ReactHookEffectTags, ./ReactFiberBeginWork, ./ReactFiberDevToolsHook, ./ReactFiberCallUserSpace, ./ReactCurrentFiber
+- contentTerms: CRUD, LICENSE, MIT, TODO, refCleanup, this.props, this.state
+- edges: exports→commitHookLayoutEffects, defined_in→commitHookLayoutEffects, exports→commitHookLayoutUnmountEffects, defined_in→commitHookLayoutUnmountEffects, exports→commitHookEffectListMount, defined_in→commitHookEffectListMount, exports→commitHookEffectListUnmount, defined_in→commitHookEffectListUnmount, exports→commitHookPassiveMountEffects, defined_in→commitHookPassiveMountEffects, exports→commitHookPassiveUnmountEffects, defined_in→commitHookPassiveUnmountEffects
+
+### packages/react-reconciler/src/ReactFiberConcurrentUpdates.js (file) [0.5, structural]
+- source: packages/react-reconciler/src/ReactFiberConcurrentUpdates.js
+- lang: js
+- exports: ConcurrentUpdate, finishQueueingConcurrentUpdates, getConcurrentlyUpdatedLanes, enqueueConcurrentHookUpdate, enqueueConcurrentHookUpdateAndEagerlyBailout, enqueueConcurrentClassUpdate, enqueueConcurrentRenderForLane, unsafe_markUpdateLaneFromFiberToRoot
+- imports: ./ReactInternalTypes, ./ReactFiberHooks, ./ReactFiberClassUpdateQueue, ./ReactFiberLane, ./ReactFiberOffscreenComponent, ./ReactFiberWorkLoop, ./ReactFiberLane, ./ReactFiberFlags, ./ReactWorkTags, ./ReactFiberOffscreenComponent
+- contentTerms: LICENSE, MIT, NOTE, TODO, childLanes, lane, markUpdateLaneFromFiberToRoot, return, root
+- edges: exports→enqueueConcurrentHookUpdate, defined_in→enqueueConcurrentHookUpdate, exports→enqueueConcurrentHookUpdateAndEagerlyBailout, defined_in→enqueueConcurrentHookUpdateAndEagerlyBailout
+
+### packages/shared/forks/ReactFeatureFlags.test-renderer.native-fb.js (file) [0.5, structural]
+- source: packages/shared/forks/ReactFeatureFlags.test-renderer.native-fb.js
+- lang: js
+- exports: alwaysThrottleRetries, disableClientCache, disableCommentsAsDOMContainers, disableInputAttributeSyncing, disableLegacyContext, disableLegacyContextForFunctionComponents, disableLegacyMode, disableSchedulerTimeoutInWorkLoop, disableTextareaChildren, enableAsyncDebugInfo, enableAsyncIterableChildren, enableCPUSuspense, enableCreateEventHandleAPI, enableMoveBefore, enableFizzExternalRuntime, enableInfiniteRenderLoopDetection, enableLegacyCache, enableLegacyFBSupport, enableLegacyHidden, enableNoCloningMemoCache, enableObjectFiber, enableProfilerCommitHooks, enableProfilerNestedUpdatePhase, enableProfilerTimer, enableReactTestRendererWarning, enableRetryLaneExpiration, enableSchedulingProfiler, enableComponentPerformanceTrack, enablePerformanceIssueReporting, enableScopeAPI, enableEagerAlternateStateNodeCleanup, enableEffectEventMutationPhase, enableSuspenseAvoidThisFallback, enableSuspenseCallback, enableTaint, enableTransitionTracing, enableTrustedTypesIntegration, enableUpdaterTracking, passChildrenWhenCloningPersistedNodes, retryLaneExpirationMs, syncLaneExpirationMs, transitionLaneExpirationMs, enableYieldingBeforePassive, enableThrottledScheduling, enableViewTransition, enableGestureTransition, enableScrollEndPolyfill, enableSuspenseyImages, enableFizzBlockingRender, enableSrcObject, enableHydrationChangeEvent, enableDefaultTransitionIndicator, enableFragmentRefs, enableFragmentRefsScrollIntoView, enableFragmentRefsInstanceHandles, enableFragmentRefsTextNodes, ownerStackLimit, enableOptimisticKey, enableParallelTransitions
+- imports: 
+- contentTerms: LICENSE, MIT, alwaysThrottleRetries, disableClientCache, disableCommentsAsDOMContainers, disableInputAttributeSyncing, disableLegacyContext, disableLegacyContextForFunctionComponents, disableLegacyMode, disableSchedulerTimeoutInWorkLoop, disableTextareaChildren, enableAsyncDebugInfo, enableAsyncIterableChildren, enableCPUSuspense, enableComponentPerformanceTrack, enableCreateEventHandleAPI, enableDefaultTransitionIndicator, enableEagerAlternateStateNodeCleanup, enableEffectEventMutationPhase, enableFizzBlockingRender, enableFizzExternalRuntime, enableFragmentRefs, enableFragmentRefsInstanceHandles, enableFragmentRefsScrollIntoView, enableFragmentRefsTextNodes, enableGestureTransition, enableHydrationChangeEvent, enableInfiniteRenderLoopDetection, enableLegacyCache, enableLegacyFBSupport, enableLegacyHidden, enableMoveBefore, enableNoCloningMemoCache, enableObjectFiber, enableOptimisticKey, enableParallelTransitions, enablePerformanceIssueReporting, enableProfilerCommitHooks, enableProfilerNestedUpdatePhase, enableProfilerTimer
+- edges: exports→enableProfilerCommitHooks, defined_in→enableProfilerCommitHooks
+
+### packages/shared/forks/ReactFeatureFlags.native-fb.js (file) [0.5, structural]
+- source: packages/shared/forks/ReactFeatureFlags.native-fb.js
+- lang: js
+- exports: disableClientCache, disableCommentsAsDOMContainers, disableInputAttributeSyncing, disableLegacyContext, disableLegacyContextForFunctionComponents, disableLegacyMode, disableSchedulerTimeoutInWorkLoop, disableTextareaChildren, enableAsyncDebugInfo, enableAsyncIterableChildren, enableCPUSuspense, enableCreateEventHandleAPI, enableMoveBefore, enableFizzExternalRuntime, enableInfiniteRenderLoopDetection, enableLegacyCache, enableLegacyFBSupport, enableLegacyHidden, enableNoCloningMemoCache, enableProfilerCommitHooks, enableProfilerNestedUpdatePhase, enableProfilerTimer, enableReactTestRendererWarning, enableRetryLaneExpiration, enableSchedulingProfiler, enableScopeAPI, enableSuspenseAvoidThisFallback, enableSuspenseCallback, enableTaint, enableTransitionTracing, enableTrustedTypesIntegration, enableUpdaterTracking, retryLaneExpirationMs, syncLaneExpirationMs, transitionLaneExpirationMs, enableYieldingBeforePassive, enableThrottledScheduling, enableViewTransition, enableGestureTransition, enableScrollEndPolyfill, enableSuspenseyImages, enableFizzBlockingRender, enableSrcObject, enableHydrationChangeEvent, enableDefaultTransitionIndicator, ownerStackLimit, enableComponentPerformanceTrack, enablePerformanceIssueReporting, enableInternalInstanceMap, enableOptimisticKey, enableParallelTransitions
+- imports: 
+- contentTerms: LICENSE, MIT, disableClientCache, disableCommentsAsDOMContainers, disableInputAttributeSyncing, disableLegacyContext, disableLegacyContextForFunctionComponents, disableLegacyMode, disableSchedulerTimeoutInWorkLoop, disableTextareaChildren, enableAsyncDebugInfo, enableAsyncIterableChildren, enableCPUSuspense, enableComponentPerformanceTrack, enableCreateEventHandleAPI, enableDefaultTransitionIndicator, enableFizzBlockingRender, enableFizzExternalRuntime, enableGestureTransition, enableHydrationChangeEvent, enableInfiniteRenderLoopDetection, enableInternalInstanceMap, enableLegacyCache, enableLegacyFBSupport, enableLegacyHidden, enableMoveBefore, enableNoCloningMemoCache, enableOptimisticKey, enableParallelTransitions, enablePerformanceIssueReporting, enableProfilerCommitHooks, enableProfilerNestedUpdatePhase, enableProfilerTimer, enableReactTestRendererWarning, enableRetryLaneExpiration, enableSchedulingProfiler, enableScopeAPI, enableScrollEndPolyfill, enableSrcObject, enableSuspenseAvoidThisFallback
+- edges: exports→enableProfilerCommitHooks, defined_in→enableProfilerCommitHooks
+
+### getAdditionalEffectHooksFromSettings (function) [1, keyword]
+- signature: (settings: Rule.RuleContext['settings'],): RegExp | undefined
+- params: settings
+- edges: exports→packages/eslint-plugin-react-hooks/src/shared/Utils.ts, defined_in→packages/eslint-plugin-react-hooks/src/shared/Utils.ts
+
+### checkDidRenderIdHook (function) [1, keyword]
+- signature: ()
+- edges: exports→packages/react-reconciler/src/ReactFiberHooks.js, defined_in→packages/react-reconciler/src/ReactFiberHooks.js
+
+## Omitted (4921 nodes)
+- 577 file, 27 doc, 175 section, 3221 function, 921 entity
+- Notable omissions:
+  - 19.1.0 (March 28, 2025) [query-match]
+  - 18.3.0 (April 25, 2024) [query-match]
+  - 18.0.0 (March 29, 2022) [query-match]
+  - Breaking Changes [query-match]
+  - Notable Changes [query-match]
+
